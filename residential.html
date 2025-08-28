@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+
+  <title>Residential Rooftop Solar | UTC Solar</title>
+  <meta name="description" content="Residential Rooftop Solar — Free consultation with UTC Solar.">
+
+  <!-- Page-scoped helpers to sync with On-Grid/Off-Grid look -->
+  <style>
+    :root{ --utc-primary:#0d6efd; }
+    /* Section bands */
+    .section-soft-blue{background:linear-gradient(180deg,#f6f9ff 0,#fff 100%)}
+    .section-soft-gray{background:linear-gradient(180deg,#fafbfc 0,#fff 100%)}
+    /* Tinted blocks/cards */
+    .on-grid-card{background:#f7fbff;border:1px solid #e5f0ff;border-radius:.75rem}
+    .on-grid-card.alt{background:#fbfcfe;border-color:#e9eef8}
+    /* Make headings blue inside our blocks (backup in case styles.css missed it) */
+    .on-grid-card h1,.on-grid-card h2,.on-grid-card h3,.on-grid-card h4,.on-grid-card h5,
+    .card.consult-card .card-title{color:var(--utc-primary)}
+    .utc-blue{color:var(--utc-primary)!important}
+
+    /* Flow diagram tiles */
+    .flow-step{background:#fff;border:1px dashed #d7e5ff;border-radius:.75rem;padding:1rem;height:100%}
+    .flow-img{width:100%;height:140px;object-fit:cover;border-radius:.5rem;margin-bottom:.5rem}
+    .flow-arrow{font-size:24px;line-height:1;text-align:center;color:#6c757d}
+
+    /* Small helpers */
+    .chip{border:1px solid #e5e7eb;background:#fff;border-radius:999px;padding:.4rem .8rem;font-size:.9rem}
+    .chip-group .chip.active{background:#e7f0ff;border-color:#bcd4ff;color:#0d6efd}
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg sticky-top bg-white shadow-sm main-nav">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <img src="assets/utc logo.png" alt="UTC Solar Logo" class="brand-logo" width="80" height="80"/>
+        <span class="brand-name">UTC Solar</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navCollapse">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navCollapse">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Our Offerings</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item active" href="residential.html">Residential</a></li>
+              <li><a class="dropdown-item" href="commercial.html">Commercial</a></li>
+              <li><a class="dropdown-item" href="society.html">Housing Societies</a></li>
+              <li><a class="dropdown-item" href="cleaning-maintenance.html">Cleaning &amp; Maintenance</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Solar Solutions</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="on-grid.html">On Grid Solar</a></li>
+              <li><a class="dropdown-item" href="off-grid.html">Off Grid Solar</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a class="nav-link" href="index.html#calculator">Solar Calculator</a></li>
+          <li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li>
+          <li class="nav-item">
+            <a class="nav-link btn btn-warning ms-lg-2 text-dark fw-bold" href="residential.html#lead-form">Signup for Free Electricity</a>
+          </li>
+          <li class="nav-item"><a class="nav-link btn btn-success ms-lg-2 text-white" id="whatsappCTA" target="_blank">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Residential hero — same look as On-Grid -->
+<header class="on-grid-hero hero-resi">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-lg-6">
+        <h1 class="display-6 fw-bold">Residential Rooftop Solar</h1>
+        <p class="lead opacity-75">
+          End-to-end rooftop solar with <strong>Solar Vault™</strong>, premium BOS & safety-first installation.
+        </p>
+        <div class="d-flex gap-2 flex-wrap">
+          <a href="#calculator" class="btn btn-light">Estimate Savings</a>
+          <a href="#lead-form" class="btn btn-success">Free Consultation</a>
+        </div>
+      </div>
+      <div class="col-lg-6 text-center">
+        <!-- Use your residential hero image; falls back to UTC logo if not present -->
+        <img 
+          src="assets/residencial02.jpg" 
+          srcset="D:\utc website code\utc_solar_exact_4files v4.0\New site updated in night 19082025\UTC_Solar_Site_OnOffGrid_Updated\assets\residencial02.jpg" 
+          onerror="this.onerror=null;this.src='assets/utc logo.png'" 
+          class="img-fluid rounded-3 shadow" 
+          alt="Residential Solar Hero">
+      </div>
+    </div>
+  </div>
+</header>
+
+
+  <!-- Lead form split (kept) -->
+  <section id="lead-form" class="consult-split py-5 section-soft-blue">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <div class="consult-copy">
+            <h2 class="display-6 mb-3 utc-blue">Schedule a <span class="highlight">FREE consultation</span></h2>
+            <p class="text-light-emphasis mb-0">Get genuine advice from our solar experts. No pressure—book only if you’re satisfied!</p>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="card consult-card p-3 p-md-4">
+            <form id="utcLeadForm" novalidate>
+              <div class="mb-3"><label class="form-label">Full Name <span class="text-danger">*</span></label><input type="text" class="form-control" id="leadName" required></div>
+              <div class="mb-3"><label class="form-label">WhatsApp number <span class="text-danger">*</span></label><input type="tel" class="form-control" id="leadPhone" inputmode="numeric" pattern="\d{10}" required placeholder="10-digit mobile"></div>
+              <div class="mb-2"><label class="form-label">Monthly Electricity Bill <span class="text-danger">*</span></label>
+                <div class="chip-group" role="group" aria-label="Bill range">
+                  <button type="button" class="chip" data-value="<1500">Less than ₹1500</button>
+                  <button type="button" class="chip" data-value="1500-2500">₹1500 – ₹2500</button>
+                  <button type="button" class="chip" data-value="2500-4000">₹2500 – ₹4000</button>
+                  <button type="button" class="chip" data-value="4000-8000">₹4000 – ₹8000</button>
+                  <button type="button" class="chip" data-value=">8000">More than ₹8000</button>
+                </div>
+                <input type="hidden" id="leadBillRange" required>
+                <div class="invalid-feedback d-block small" id="billRangeError" style="display:none;">Please choose your bill range.</div>
+              </div>
+              <div class="row g-3">
+                <div class="col-md-6"><label class="form-label">Pin code <span class="text-danger">*</span></label><input type="text" class="form-control" id="leadPincode" pattern="\d{6}" required placeholder="6-digit PIN"></div>
+                <div class="col-md-6"><label class="form-label">City</label><input type="text" class="form-control" id="leadCity" placeholder="e.g., Pune"></div>
+              </div>
+              <div class="mt-3 mb-3"><label class="form-label">Email</label><input type="email" class="form-control" id="leadEmail" placeholder="you@example.com"></div>
+              <div class="form-check mb-3"><input class="form-check-input" type="checkbox" value="1" id="leadConsent" checked required><label class="form-check-label small" for="leadConsent">I agree to UTC Solar’s terms & privacy policy</label></div>
+              <button class="btn btn-cta w-100" type="submit">Yes! Reduce my electricity bill</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+       <!-- Benefits split (2 columns) -->
+<section class="benefits-split py-5">
+  <div class="container">
+    <div class="row g-4 align-items-stretch">
+
+      <!-- LEFT -->
+      <div class="col-lg-6">
+        <div class="benefit-panel h-100">
+          <h3 class="section-heading mb-3">What you get</h3>
+          <ul class="big-list mb-0">
+            <li>Personalized system sizing &amp; shading analysis</li>
+            <li>Solar Vault™ prefabricated structure (no rust)</li>
+            <li>Premium BOS &amp; standard earthing</li>
+            <li>Net-metering &amp; PM Surya Ghar subsidy assistance</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- RIGHT -->
+      <div class="col-lg-6">
+        <div class="benefit-panel h-100">
+          <h3 class="section-heading mb-3">Break-even &amp; Models</h3>
+
+          <p class="lead-tight mb-2">
+            <strong>OPEX (Zero Investment)</strong>: Pay per kWh; typical <strong>1–4 year</strong> break-even.
+          </p>
+          <p class="lead-tight mb-3">
+            <strong>CAPEX</strong>: You own the asset; highest long-term ROI, subsidy eligible.
+          </p>
+
+          <!-- (optional) compact table; delete if you don't want it -->
+          
+
+    </div>
+  </div>
+</section>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE UTC -->
+  <div class="section-soft-blue py-5">
+    <section class="container">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold utc-blue">Why choose UTC for your solar installation</h2>
+        <p class="text-muted mb-0">Safe engineering, fast installs, easy financing, and long-term care.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="on-grid-card p-3 p-md-4 h-100">
+            <h5>0% EMI Financing Plans</h5>
+            <p class="mb-0">Switching to solar made easy &amp; affordable with <strong>0% for 6 months</strong>.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="on-grid-card alt p-3 p-md-4 h-100">
+            <h5>Cyclone-Proof, Safe Rooftop Solar</h5>
+            <p class="mb-0">Installations engineered to handle winds up to <strong>170 km/h</strong>.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="on-grid-card p-3 p-md-4 h-100">
+            <h5>₹1 Lakh Water-Leakage Guarantee</h5>
+            <p class="mb-0">Chemical anchoring to protect your roof—plus coverage up to <strong>₹1,00,000</strong>.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="on-grid-card alt p-3 p-md-4 h-100">
+            <h5>5-Year Professional Maintenance</h5>
+            <p class="mb-0">Quarterly deep cleaning, health checks &amp; repairs included.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Financing table -->
+      <div class="on-grid-card p-3 p-md-4 mt-4">
+        <h5 class="mb-3">Easy Financing Plans</h5>
+        <div class="table-responsive">
+          <table class="table table-bordered align-middle">
+            <thead class="table-light">
+              <tr><th>Plan</th><th>Tenure</th><th>Notes</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Zero-Cost EMI</td><td>6 months</td><td>0% interest, fast processing</td></tr>
+              <tr><td>EMI Plan</td><td>36 months</td><td>Competitive rate, low monthly outgo</td></tr>
+              <tr><td>EMI Plan</td><td>60 months</td><td>Lowest EMI; ideal for budget comfort</td></tr>
+              <tr><td>Instant Approval</td><td>—</td><td>Immediate EMI approval during consultation</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- MAINTENANCE & MONITORING -->
+  <section class="container py-5">
+    <div class="row g-4">
+      <div class="col-lg-6">
+        <div class="on-grid-card p-3 p-md-4 h-100">
+          <h4 class="mb-2">How do we do it?</h4>
+          <div class="mb-3">
+            <h6 class="utc-blue mb-1">Process 1 — Professional Solar Panel Cleaning</h6>
+            <p class="mb-0">Minimum <strong>45 visits</strong> in 5 years under <strong>GoodZero™</strong>.</p>
+          </div>
+          <div class="mb-3">
+            <h6 class="utc-blue mb-1">Process 2 — Preventive Maintenance</h6>
+            <p class="mb-0">Proactive system health checks for consistent performance.</p>
+          </div>
+          <div class="mb-3">
+            <h6 class="utc-blue mb-1">Process 3 — 24×7 Online Monitoring</h6>
+            <p class="mb-0">Experts monitor KPIs and take corrective actions when needed.</p>
+          </div>
+          <div>
+            <h6 class="utc-blue mb-1">Process 4 — Stringent Quality Control</h6>
+            <p class="mb-0"><strong>100+ quality checks</strong> on modules and BOS.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <div class="on-grid-card alt p-3 p-md-4 h-100">
+          <h4 class="mb-2">Precision designs, leakage-proof mounts, top-notch safety</h4>
+          <p class="mb-2">UTC’s <strong>WindPro Mount™</strong> — flagship module mounting structures, engineered for homes:</p>
+          <ul class="mb-2">
+            <li>Pre-fabricated with precision manufacturing</li>
+            <li>Modular &amp; ready-to-install</li>
+            <li>100% rust-free (guaranteed) • 10-year warranty</li>
+          </ul>
+          <div class="row g-3">
+            <div class="col-6"><img class="img-fluid rounded" src="https://images.unsplash.com/photo-1604147495798-57beb5d6af73?q=80&w=600&auto=format&fit=crop" alt="Prefabricated structures"></div>
+            <div class="col-6"><img class="img-fluid rounded" src="https://images.unsplash.com/photo-1484704849700-f032a568e944?q=80&w=600&auto=format&fit=crop" alt="Leakage-proof mounting"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="on-grid-card p-3 p-md-4 mt-4">
+      <h4 class="mb-2">All-Weather Mounting • Cyclone-Proof</h4>
+      <p class="mb-2">Our WindPro Mount™ structures are engineered to handle wind speeds up to <strong>170 km/h</strong>. With changing climate patterns and more frequent cyclones, your rooftop solar is designed to withstand them.</p>
+      <p class="mb-2">Installations use <strong>chemical anchoring</strong> to prevent roof leakage. You also get up to <strong>₹1 lakh</strong> coverage if any water leakage occurs due to our installation.</p>
+      <div class="row g-3">
+        <div class="col-6 col-md-3"><img class="img-fluid rounded" src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=500&auto=format&fit=crop" alt="Cyclone-proof solar"></div>
+        <div class="col-6 col-md-3"><img class="img-fluid rounded" src="https://images.unsplash.com/photo-1594007654729-e9a6f8f0f7e0?q=80&w=500&auto=format&fit=crop" alt="Anchoring on concrete"></div>
+        <div class="col-6 col-md-3"><img class="img-fluid rounded" src="https://images.unsplash.com/photo-1558449033-6b3e62e06de3?q=80&w=500&auto=format&fit=crop" alt="Quality checks"></div>
+        <div class="col-6 col-md-3"><img class="img-fluid rounded" src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?q=80&w=500&auto=format&fit=crop" alt="Rust-free structures"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HASSLE-FREE EXPERIENCE -->
+  <div class="section-soft-gray py-5">
+    <section class="container">
+      <div class="row g-4">
+        <div class="col-lg-7">
+          <div class="on-grid-card p-3 p-md-4 h-100">
+            <h4 class="mb-3">Hassle-free, professional &amp; friendly installation</h4>
+            <ul class="mb-3">
+              <li>Free consultation to assess your needs</li>
+              <li>Free 3D design &amp; shadow analysis</li>
+              <li>Dedicated relationship manager</li>
+              <li>Hassle-free delivery &amp; installation</li>
+              <li>End-to-end government paperwork</li>
+              <li>5-year maintenance</li>
+            </ul>
+            <h6 class="utc-blue mb-1">Installed in just 8 hours</h6>
+            <p class="mb-0">Trained crews assemble &amp; commission most home systems in <strong>~8 hours</strong>, cleanly and precisely.</p>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="on-grid-card alt p-3 p-md-4 h-100">
+            <h5 class="mb-2">Subsidy: Assured &amp; Quick</h5>
+            <p>Thousands of families have availed subsidy benefits with UTC support. We’re empanelled on India’s National Solar Portal—subsidy is deposited directly to your account after commissioning.</p>
+            <p class="mb-0"><strong>Avail up to ₹78,000</strong> under PM Surya Ghar (as per current norms).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- FLOW DIAGRAM with images -->
+  <!-- TIMELINE — The solar switch made simple -->
+<section class="timeline-section py-5">
+  <div class="container">
+    <div class="text-center mb-4">
+      <h2 class="fw-bold timeline-title">The solar switch made simple</h2>
+      <p class="lead mb-0">Switching to solar can seem daunting, but we’ve got you covered. Here’s how it works.</p>
+    </div>
+
+    <div class="timeline-grid">
+      <!-- 1 -->
+      <div class="tl-row">
+        <span class="tl-dot"></span>
+        <div class="tl-card">
+          <img class="tl-icon" src="assets/process/consultant.png" alt="Consultation icon"
+     onerror="this.onerror=null;this.src='assets/consultant.png'">
+          <h5>Free in-home consultation</h5>
+          <p>A UTC consultant will survey your home, answer questions and generate a custom digital design of your roof-top system.</p>
+          <div class="mt-3">
+            <a href="#lead-form" class="btn tl-cta">Schedule a free consultation</a>
+          </div>
+        </div>
+        <div></div>
+      </div>
+
+      <!-- 2 -->
+      <div class="tl-row">
+        <span class="tl-dot"></span>
+        <div></div>
+        <div class="tl-card right">
+          <img class="tl-icon" src="assets/process/proposal.png" alt="Proposal icon"
+     onerror="this.onerror=null;this.src='assets/proposal.png'">
+          <h5>Personalised solar proposal &amp; dedicated manager</h5>
+          <p>Based on your requirements, we create a custom proposal and assign a Delight Manager to keep you updated end-to-end.</p>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="tl-row">
+        <span class="tl-dot"></span>
+        <div class="tl-card">
+          <img class="tl-icon" src="assets/process/paperwork.png" alt="Paperwork icon"
+     onerror="this.onerror=null;this.src='assets/paperwork.png'">
+          <h5>Paperwork &amp; subsidy assistance</h5>
+          <p>We handle DISCOM coordination and subsidy applications for a hassle-free experience.</p>
+        </div>
+        <div></div>
+      </div>
+
+      <!-- 4 -->
+      <div class="tl-row">
+        <span class="tl-dot"></span>
+        <div></div>
+        <div class="tl-card right">
+          <img class="tl-icon" src="assets/process/install.png" alt="Installation icon"
+     onerror="this.onerror=null;this.src='assets/install.png'">
+          <h5>Step-by-step professional &amp; safe installation</h5>
+          <p>After your advance, the system arrives in stylish vans and is installed cleanly and on time by trained crews.</p>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="tl-row">
+        <span class="tl-dot"></span>
+        <div class="tl-card">
+         <img class="tl-icon" src="assets/process/grid.png" alt="Grid connection icon"
+     onerror="this.onerror=null;this.src='assets/grid.png'">
+          <h5>Connection to the grid</h5>
+          <p>We coordinate with the DISCOM to connect your plant to the grid and install the bi-directional meter.</p>
+        </div>
+        <div></div>
+      </div>
+
+      <!-- 6 -->
+      <div class="tl-row">
+        <span class="tl-dot"></span>
+        <div></div>
+        <div class="tl-card right">
+          <img class="tl-icon" src="assets/process/poweron.png" alt="Power on icon"
+     onerror="this.onerror=null;this.src='assets/poweron.png'">
+          <h5>Power on &amp; ongoing care</h5>
+          <p>Switch on and enjoy lower bills. We schedule quarterly deep cleaning &amp; preventive checks for 5 years.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-utc pt-5 pb-4">
+  <div class="container">
+
+    <!-- Brand + Tagline + Contact -->
+    <div class="row align-items-start brand-row g-4 mb-4">
+      <div class="col-lg-5">
+        <div class="d-flex align-items-center gap-3 brand-block mb-3">
+          <img src="assets/utc logo.png" alt="UTC Solar Logo">
+          <div class="brand-title">UTC Solar</div>
+        </div>
+
+        <!-- Tagline in the same color as Quick Links -->
+        <p class="small mb-4 link-light-80">
+          Rooftop solar made simple. We don't just<br>
+          sell solar — we give you peace of mind.
+        </p>
+
+        <!-- Contact quick actions -->
+        <div class="contact d-flex flex-wrap align-items-center gap-3 mb-2">
+          <a href="tel:918668353906" class="d-inline-flex align-items-center gap-2">
+            <span>📞</span> <span>8668353906</span>
+          </a>
+          <a href="mailto:utcrtm@gmail.com" class="d-inline-flex align-items-center gap-2">
+            <span>✉️</span> <span>utcrtm@gmail.com</span>
+          </a>
+        </div>
+
+        <!-- Social (optional) -->
+        <div class="social d-flex">
+          <a aria-label="Facebook" href="#!">f</a>
+          <a aria-label="YouTube" href="#!">▶</a>
+          <a aria-label="Instagram" href="#!">◎</a>
+          <a aria-label="LinkedIn" href="#!">in</a>
+        </div>
+      </div>
+
+      <!-- Our Solutions -->
+      <div class="col-6 col-lg-3">
+        <h6 class="footer-heading">Our Solutions</h6>
+        <ul class="list-unstyled mb-0">
+          <li><a href="residential.html">Residential</a></li>
+          <li><a href="commercial.html">Commercial</a></li>
+          <li><a href="society.html">Housing Society</a></li>
+          <li><a href="on-grid.html">On-Grid Solar</a></li>
+          <li><a href="off-grid.html">Off-Grid Solar</a></li>
+        </ul>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-6 col-lg-4">
+        <h6 class="footer-heading">Quick Links</h6>
+        <ul class="list-unstyled mb-3">
+          <li><a class="link-light-80" href="index.html#calculator">Solar Calculator</a></li>
+          <li><a class="link-light-80" href="residential.html#lead-form">Signup for Free Electricity</a></li>
+          <li><a class="link-light-80" href="index.html#pricing">Plans</a></li>
+          <li><a class="link-light-80" href="careers.html">Careers</a></li>
+          <li><a class="link-light-80" href="index.html#contact">Contact</a></li>
+        </ul>
+
+        <!-- Address in the same color as Quick Links -->
+        <h6 class="footer-heading">Address</h6>
+        <p class="small mb-0 link-light-80">
+          7, Bawadi Ki Chal, Near Alkapuri Tempo Stand,<br>
+          Ratlam, MP 457001
+        </p>
+      </div>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="bar d-flex flex-wrap justify-content-between align-items-center">
+      <span>© <span id="utcYear"></span> UTC Solar. All rights reserved.</span>
+      <span>PM Surya Ghar • Solar Vault™ structure • 160 km/h rating</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // year in footer
+  (function(){ 
+    const el = document.getElementById('utcYear'); 
+    if (el) el.textContent = new Date().getFullYear(); 
+  })();
+</script>
+
+
+  <a class="wa-float" id="waFloat" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+
+  <script>
+    // Optional: make chips toggle and set the hidden input
+    document.addEventListener('DOMContentLoaded', () => {
+      const group = document.querySelector('.chip-group');
+      if (!group) return;
+      const hidden = document.getElementById('leadBillRange');
+      group.querySelectorAll('.chip').forEach(btn => {
+        btn.addEventListener('click', () => {
+          group.querySelectorAll('.chip').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          hidden.value = btn.dataset.value || '';
+          document.getElementById('billRangeError').style.display = hidden.value ? 'none' : 'block';
+        });
+      });
+      const year = document.getElementById('year'); if (year) year.textContent = new Date().getFullYear();
+    });
+  </script>
+</body></html>

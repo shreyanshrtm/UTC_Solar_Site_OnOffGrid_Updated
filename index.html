@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+
+
+
+  
+<title>UTC Solar — Rooftop Solar for Homes & Businesses</title>
+<meta name="description" content="UTC Solar delivers premium rooftop solar with Solar Vault™ and 160 km/h wind rating. Transparent pricing and PM Surya Ghar subsidy assistance.">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg sticky-top bg-white shadow-sm main-nav">
+  <div class="container">
+    <!-- Brand -->
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+      <img src="assets/utc logo.png" alt="UTC Solar" class="brand-logo" />
+      <span class="brand-name">UTC Solar</span>
+    </a>
+
+    <!-- Toggler -->
+    <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navCollapse"
+            aria-controls="navCollapse" aria-expanded="false"
+            aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu -->
+    <div class="collapse navbar-collapse" id="navCollapse">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+            Our Offerings
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="residential.html">Residential</a></li>
+            <li><a class="dropdown-item" href="commercial.html">Commercial</a></li>
+            <li><a class="dropdown-item" href="society.html">Housing Societies</a></li>
+            <li><a class="dropdown-item" href="cleaning-maintenance.html">Cleaning & Maintenance</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+            Solar Solutions
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="on-grid.html">On Grid Solar</a></li>
+            <li><a class="dropdown-item" href="off-grid.html">Off Grid Solar</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="index.html#calculator">Solar Calculator</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="careers.html">Careers</a>
+        </li>
+
+        <!-- CTAs as proper nav items -->
+        <li class="nav-item">
+          <a class="btn btn-warning nav-cta text-dark fw-semibold ms-lg-2"
+             href="residential.html#lead-form">
+            <span class="d-none d-xl-inline">Signup for Free Electricity</span>
+            <span class="d-xl-none">Free Electricity</span>
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="btn btn-success nav-cta text-white ms-lg-1"
+             id="whatsappCTA" target="_blank" href="#">
+            WhatsApp
+          </a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<script>
+(function () {
+  const OFFSET = document.querySelector('.main-nav')?.offsetHeight || 80;
+
+  function scrollToId(id) {
+    const el = document.getElementById(id);
+    if (!el) return false;
+    const top = el.getBoundingClientRect().top + window.pageYOffset - OFFSET;
+    window.scrollTo({ top, behavior: 'smooth' });
+    return true;
+  }
+
+  // Intercept clicks anywhere in the hero (even if an overlay tries to swallow them)
+  document.addEventListener('click', function (e) {
+    const link = e.target.closest('a[href="#calculator"]');
+    if (!link) return;
+
+    e.preventDefault();
+    e.stopPropagation();
+
+    if (!scrollToId('calculator')) {
+      // If the calculator isn't on this page, go to the home page version
+      window.location.href = 'index.html#calculator';
+    }
+  }, true); // capture phase to beat any rogue global handler
+})();
+</script>
+
+<script>
+(function () {
+  // height of your sticky navbar so the scroll stops nicely below it
+  const OFFSET = document.querySelector('.main-nav')?.offsetHeight || 80;
+
+  function smoothTo(id) {
+    const el = document.getElementById(id);
+    if (!el) return false;
+    const top = el.getBoundingClientRect().top + window.pageYOffset - OFFSET;
+    window.scrollTo({ top, behavior: 'smooth' });
+    return true;
+  }
+
+  // Beat any rogue/global click handlers with capture + stopImmediatePropagation
+  document.addEventListener('click', function (e) {
+    const link = e.target.closest('a[href="#calculator"]');
+    if (!link) return;
+
+    e.preventDefault();
+    e.stopPropagation();
+    if (e.stopImmediatePropagation) e.stopImmediatePropagation();
+
+    if (!smoothTo('calculator')) {
+      window.location.href = 'index.html#calculator';
+    }
+  }, true); // capture phase
+})();
+</script>
+
+
+<header class="hero-slider">
+  <div id="heroCarousel"
+       class="carousel slide carousel-fade"
+       data-bs-ride="carousel"
+       data-bs-interval="4000"
+       data-bs-pause="hover"
+       data-bs-wrap="true">
+
+    <!-- dots -->
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+
+    <div class="carousel-inner">
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
+        <!-- 🔁 use the real filename you have: .jpg or .png (not .png.jpg) -->
+        <div class="hero-slide" style="background-image:url('assets/banner2.jpg');">
+          <div class="container py-5">
+            <div class="row align-items-center g-4 content">
+              <div class="col-lg-6 order-2 order-lg-1">
+                <h1 class="display-5 fw-bold text-nowrap">Go Solar. Save for decades.</h1>
+                <p class="lead">End-to-end rooftop solar with <strong>Solar Vault™</strong>, premium BOS & safety-first installation.</p>
+                <div class="d-flex gap-2 flex-wrap">
+                  <a href="#calculator" class="btn btn-primary js-goto-calc">Estimate Savings</a>
+                  <a href="residential.html#lead-form" class="btn btn-outline-light">Get a Free Consultation</a>
+                </div>
+                <div class="mt-3 small">Storm-rated up to <strong>160 km/h</strong> • 25-year panel warranty</div>
+              </div>
+              <div class="col-lg-6 order-1 order-lg-2 text-center"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item">
+        <div class="hero-slide" style="background-image:url('assets/banner3.jpg');">
+          <div class="container py-5">
+            <div class="row align-items-center g-4 content">
+              <div class="col-lg-6 order-2 order-lg-1">
+                <h1 class="display-5 fw-bold">Your Roof. Your Power.</h1>
+                <p class="lead">Clean energy, predictable bills, and a structure built to last 25+ years.</p>
+                <div class="d-flex gap-2 flex-wrap">
+                  <a href="#calculator" class="btn btn-primary js-scroll">Estimate Savings</a>
+                  <a href="residential.html#lead-form" class="btn btn-outline-light">Book a Site Visit</a>
+                </div>
+              </div>
+              <div class="col-lg-6 order-1 order-lg-2 text-center"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="carousel-item">
+        <div class="hero-slide" style="background-image:url('assets/banner4.jpg');">
+          <div class="container py-5">
+            <div class="row align-items-center g-4 content">
+              <div class="col-lg-6 order-2 order-lg-1">
+                <h1 class="display-5 fw-bold text-nowrap">Smart, Safe & Subsidy-ready</h1>
+                <p class="lead">Net metering, DBT subsidy support, EMI options, and pro after-sales.</p>
+                <div class="d-flex gap-2 flex-wrap">
+                  <a href="#calculator" class="btn btn-primary js-goto-calc">Start Calculating</a>
+                  <a href="residential.html#lead-form" class="btn btn-outline-light">Talk to an Expert</a>
+                </div>
+              </div>
+              <div class="col-lg-6 order-1 order-lg-2 text-center"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- arrows -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</header>
+
+
+<section id="value" class="py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-4">
+      <h2 class="fw-bold">Why UTC Solar</h2>
+      <p class="text-muted">Built like a fortress, designed for savings.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3"><div class="card h-100"><div class="card-body"><h5>Solar Vault™</h5><p>Prefabricated, precision-fit structure; lifetime no-rust guarantee.</p></div></div></div>
+      <div class="col-md-6 col-lg-3"><div class="card h-100"><div class="card-body"><h5>160 km/h rating</h5><p>Engineering-tested high wind performance with robust anchoring.</p></div></div></div>
+      <div class="col-md-6 col-lg-3"><div class="card h-100"><div class="card-body"><h5>Premium BOS</h5><p>Heavy-duty cables, earthing kit, branded inverters & protection.</p></div></div></div>
+      <div class="col-md-6 col-lg-3"><div class="card h-100"><div class="card-body"><h5>End‑to‑End</h5><p>Survey, design, install, subsidy paperwork, lifetime service.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="py-5">
+  <div class="container">
+    <div class="text-center mb-4"><h2 class="fw-bold">How it works</h2><p class="text-muted">Simple steps to go solar with confidence.</p></div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3"><div class="step"><span>1</span><h6>Consultation</h6><p>Share bill & roof details. We assess feasibility.</p></div></div>
+      <div class="col-md-6 col-lg-3"><div class="step"><span>2</span><h6>Design</h6><p>3D layout, shading analysis & transparent proposal.</p></div></div>
+      <div class="col-md-6 col-lg-3"><div class="step"><span>3</span><h6>Subsidy & DISCOM</h6><p>National Portal/Sandes, DISCOM NOC, approvals.</p></div></div>
+      <div class="col-md-6 col-lg-3"><div class="step"><span>4</span><h6>Install & Commission</h6><p>Safe install with Solar Vault™, net meter & DBT.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="calculator" class="py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-4">
+      <h2 class="fw-bold">Solar Savings Calculator</h2>
+      <p class="text-muted">City tariffs auto-apply for accurate estimates.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-5">
+        <form id="calcForm" class="card p-3 p-md-4">
+          <div class="mb-3"><label class="form-label">City</label><select class="form-select" id="citySelect"></select></div>
+          <div class="mb-3"><label class="form-label">Monthly Bill (₹)</label><input type="number" class="form-control" id="monthlyBill" value="3000" min="500" step="100"></div>
+          <div class="mb-3"><label class="form-label">Preferred System Size (kW)</label><input type="number" class="form-control" id="systemSize" placeholder="Auto" step="0.1" min="1"></div>
+          <div class="mb-3"><label class="form-label">Roof Type</label><select class="form-select" id="roofType"><option value="flat">Flat RCC</option><option value="sloped">Sloped/Tiled</option></select></div>
+          <button type="submit" class="btn btn-primary w-100">Calculate</button>
+          <div class="small text-muted mt-2">* DBT to bank post commissioning.</div>
+        </form>
+      </div>
+      <div class="col-lg-7">
+        <div id="calcResults" class="card p-3 p-md-4">
+          <div class="d-flex justify-content-between flex-wrap align-items-center"><h5 class="mb-0">Your Estimate</h5><span class="badge text-bg-secondary" id="tariffBadge">Tariff: ₹ — /kWh</span></div><hr>
+          <div class="row g-4">
+            <div class="col-sm-6"><div class="result-tile"><div class="label">Recommended System</div><div class="value" id="recSize">— kW</div><div class="sub">~90% bill offset</div></div></div>
+            <div class="col-sm-6"><div class="result-tile"><div class="label">Pre‑Subsidy Price</div><div class="value" id="prePrice">₹ —</div><div class="sub">Incl. Solar Vault™</div></div></div>
+            <div class="col-sm-6"><div class="result-tile"><div class="label">Subsidy (PM Surya Ghar)</div><div class="value text-success" id="subsidyAmt">₹ —</div><div class="sub">₹30k/kW up to 2kW + ₹18k (3rd kW), max ₹78k</div></div></div>
+            <div class="col-sm-6"><div class="result-tile"><div class="label">Effective Price</div><div class="value" id="effPrice">₹ —</div><div class="sub">After subsidy</div></div></div>
+            <div class="col-12"><div class="result-tile"><div class="label">Estimated Monthly Savings</div><div class="value" id="savings">₹ —</div><div class="sub">Payback typically 3–5 years</div></div></div>
+          </div>
+          <div class="d-flex gap-2 mt-3 flex-wrap">
+            <a class="btn btn-outline-primary" href="residential.html#lead-form">Free Home Consultation</a>
+            <a class="btn btn-outline-secondary" href="society.html">Housing Society</a>
+            <a class="btn btn-outline-dark" href="commercial.html">Commercial</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" class="py-5">
+  <div class="container">
+    <div class="text-center mb-4"><h2 class="fw-bold">Transparent Plan Pricing</h2><p class="text-muted">Sample packages; final quote varies by roof & components.</p></div>
+    <div class="row g-4">
+      <div class="col-md-6"><div class="card h-100 pricing-card"><div class="card-body">
+        <div class="d-flex justify-content-between align-items-center mb-2"><h5 class="mb-0">3 kW Home System</h5><span class="badge text-bg-info">Popular</span></div>
+        <ul class="list-unstyled small mb-3"><li>• Solar Vault™ · 160 km/h wind rated</li><li>• Premium BOS & earthing</li><li>• Net-metering & subsidy help</li></ul>
+        <div class="display-6">₹2,10,000</div><div class="text-success">– ₹78,000 → <strong>₹1,32,000</strong></div><div class="small text-muted">* Subsidy capping for 3–10 kW.</div>
+      </div></div></div>
+      <div class="col-md-6"><div class="card h-100 pricing-card"><div class="card-body">
+        <div class="d-flex justify-content-between align-items-center mb-2"><h5 class="mb-0">5 kW Home System</h5><span class="badge text-bg-secondary">Best Value</span></div>
+        <ul class="list-unstyled small mb-3"><li>• Solar Vault™ · 160 km/h wind rated</li><li>• Heavy earthing & branded inverter</li><li>• Annual cleaning add-on</li></ul>
+        <div class="display-6">₹2,95,000</div><div class="text-success">– ₹78,000 → <strong>₹2,17,000</strong></div><div class="small text-muted">* Actual subsidy depends on eligibility.</div>
+      </div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="subsidy" class="py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-4"><h2 class="fw-bold">PM Surya Ghar Subsidy</h2><p class="text-muted">₹30k/kW up to 2 kW + ₹18k for the 3rd kW (max ₹78k). DBT to your bank.</p></div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3"><div class="card h-100"><div class="card-body"><h6>1. Register</h6><p>National Portal / Sandes app with DISCOM number.</p></div></div></div>
+      <div class="col-md-6 col-lg-3"><div class="card h-100"><div class="card-body"><h6>2. Feasibility & NOC</h6><p>DISCOM issues NOC for rooftop solar.</p></div></div></div>
+      <div class="col-md-6 col-lg-3"><div class="card h-100"><div class="card-body"><h6>3. Install</h6><p>UTC Solar installs Solar Vault™ system.</p></div></div></div>
+      <div class="col-md-6 col-lg-3"><div class="card h-100"><div class="card-body"><h6>4. Commission & DBT</h6><p>Commissioning certificate; subsidy credited.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="py-5">
+  <div class="container">
+    <div class="text-center mb-4"><h2 class="fw-bold">FAQs</h2></div>
+    <div class="accordion" id="faqAcc">
+      <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#f1">How accurate is the calculator?</button></h2><div id="f1" class="accordion-collapse collapse show"><div class="accordion-body">We use city tariffs and ~4 units/day per kW baseline to estimate generation. Final proposals use site-specific design.</div></div></div>
+      <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#f2">What is Solar Vault™?</button></h2><div id="f2" class="accordion-collapse collapse"><div class="accordion-body">A prefabricated, corrosion‑resistant structure engineered for speed, safety, and long life.</div></div></div>
+      <div class="accordion-item"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#f3">How long is the payback?</button></h2><div id="f3" class="accordion-collapse collapse"><div class="accordion-body">Typical home installs break even in 3–5 years depending on tariff and system size.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-4"><h2 class="fw-bold">Talk to UTC Solar</h2><p class="text-muted">Get a free consultation for homes, housing societies, or businesses.</p></div>
+    <div class="row g-4">
+      <div class="col-md-4"><a class="btn btn-outline-primary w-100 py-3" href="residential.html#lead-form">Residential</a></div>
+      <div class="col-md-4"><a class="btn btn-outline-secondary w-100 py-3" href="society.html">Housing Society</a></div>
+      <div class="col-md-4"><a class="btn btn-outline-dark w-100 py-3" href="commercial.html">Commercial</a></div>
+    </div>
+  </div>
+</section>
+<footer class="footer-utc pt-5 pb-4">
+  <div class="container">
+
+    <!-- Brand + Tagline + Contact -->
+    <div class="row align-items-start brand-row g-4 mb-4">
+      <div class="col-lg-5">
+        <div class="d-flex align-items-center gap-3 brand-block mb-3">
+          <img src="assets/utc logo.png" alt="UTC Solar Logo">
+          <div class="brand-title">UTC Solar</div>
+        </div>
+
+        <!-- Tagline in the same color as Quick Links -->
+        <p class="small mb-4 link-light-80">
+          Rooftop solar made simple. We don't just<br>
+          sell solar — we give you peace of mind.
+        </p>
+
+        <!-- Contact quick actions -->
+        <div class="contact d-flex flex-wrap align-items-center gap-3 mb-2">
+          <a href="tel:918668353906" class="d-inline-flex align-items-center gap-2">
+            <span>📞</span> <span>8668353906</span>
+          </a>
+          <a href="mailto:utcrtm@gmail.com" class="d-inline-flex align-items-center gap-2">
+            <span>✉️</span> <span>utcrtm@gmail.com</span>
+          </a>
+        </div>
+
+        <!-- Social (optional) -->
+        <div class="social d-flex">
+          <a aria-label="Facebook" href="#!">f</a>
+          <a aria-label="YouTube" href="#!">▶</a>
+          <a aria-label="Instagram" href="#!">◎</a>
+          <a aria-label="LinkedIn" href="#!">in</a>
+        </div>
+      </div>
+
+      <!-- Our Solutions -->
+      <div class="col-6 col-lg-3">
+        <h6 class="footer-heading">Our Solutions</h6>
+        <ul class="list-unstyled mb-0">
+          <li><a href="residential.html">Residential</a></li>
+          <li><a href="commercial.html">Commercial</a></li>
+          <li><a href="society.html">Housing Society</a></li>
+          <li><a href="on-grid.html">On-Grid Solar</a></li>
+          <li><a href="off-grid.html">Off-Grid Solar</a></li>
+        </ul>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-6 col-lg-4">
+        <h6 class="footer-heading">Quick Links</h6>
+        <ul class="list-unstyled mb-3">
+          <li><a class="link-light-80" href="index.html#calculator">Solar Calculator</a></li>
+          <li><a class="link-light-80" href="residential.html#lead-form">Signup for Free Electricity</a></li>
+          <li><a class="link-light-80" href="index.html#pricing">Plans</a></li>
+          <li><a class="link-light-80" href="careers.html">Careers</a></li>
+          <li><a class="link-light-80" href="index.html#contact">Contact</a></li>
+        </ul>
+
+        <!-- Address in the same color as Quick Links -->
+        <h6 class="footer-heading">Address</h6>
+        <p class="small mb-0 link-light-80">
+          7, Bawadi Ki Chal, Near Alkapuri Tempo Stand,<br>
+          Ratlam, MP 457001
+        </p>
+      </div>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="bar d-flex flex-wrap justify-content-between align-items-center">
+      <span>© <span id="utcYear"></span> UTC Solar. All rights reserved.</span>
+      <span>PM Surya Ghar • Solar Vault™ structure • 160 km/h rating</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // year in footer
+  (function(){ 
+    const el = document.getElementById('utcYear'); 
+    if (el) el.textContent = new Date().getFullYear(); 
+  })();
+</script>
+
+  <a class="wa-float" id="waFloat" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+<script>
+(function () {
+  const OFFSET = document.querySelector('.main-nav')?.offsetHeight || 80;
+
+  function goToAnchor(id) {
+    const el = document.getElementById(id);
+    if (el) {
+      const top = el.getBoundingClientRect().top + window.pageYOffset - OFFSET;
+      window.scrollTo({ top, behavior: 'smooth' });
+      return true;
+    }
+    return false;
+  }
+
+  // Capture clicks on any link to #calculator (prevents rogue handlers/overlays)
+  document.addEventListener('click', function (e) {
+    const a = e.target.closest('a[href^="#calculator"]');
+    if (!a) return;
+
+    e.preventDefault();
+    e.stopPropagation();
+
+    const ok = goToAnchor('calculator');
+    if (!ok) window.location.href = 'index.html#calculator';
+  }, true); // capture phase
+})();
+</script>
+
+</body></html>

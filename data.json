@@ -1,0 +1,20 @@
+{
+  "branding": {
+    "companyName": "UTC Solar",
+    "whatsappNumber": "918668353906"
+  },
+  "pricing": {
+    "perKW": 70000,
+    "baselinePerKW": 65000,
+    "generationPerKWDay": 4,
+    "targetOffset": 0.9
+  },
+  "cities": {
+    "Delhi": 9.0,
+    "Mumbai": 12.0,
+    "Pune": 10.0,
+    "Bengaluru": 9.5,
+    "Hyderabad": 8.5,
+    "Chennai": 8.0
+  }
+}

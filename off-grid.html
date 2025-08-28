@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Off Grid Solar — Prices, Subsidy, ROI & Working | UTC Solar</title>
+  <meta name="description" content="Learn off-grid (stand alone) solar: components, working with batteries, prices, ROI, FAQs. Free consultation by UTC Solar.">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* --- Sync with on-grid look + add attractive theme tints --- */
+
+    /* Layout helpers */
+    .sidebar-sticky{position:sticky;top:90px}
+    .consult-card .btn{height:46px}
+
+    /* Soft section bands (alternate backgrounds) */
+    .section-soft-blue{background:linear-gradient(180deg,#f6f9ff 0,#fff 100%)}
+    .section-soft-gray{background:linear-gradient(180deg,#fafbfc 0,#fff 100%)}
+
+    /* Tinted content cards */
+    .on-grid-card{
+      background:#f7fbff;            /* soft blue tint */
+      border:1px solid #e5f0ff;
+      border-radius:.75rem;
+    }
+    .on-grid-card.alt{
+      background:#fbfcfe;            /* very light gray-blue */
+      border-color:#e9eef8;
+    }
+
+    /* Flow/steps visuals */
+    .flow-step{background:#fff;border:1px dashed #d7e5ff;border-radius:.5rem;padding:.75rem 1rem}
+    .flow-arrow{font-size:22px;line-height:1;text-align:center;color:#6c757d}
+
+    /* Tables */
+    .table-on-grid thead th{white-space:nowrap}
+    .table thead th{font-weight:600}
+
+    /* Hero: ensure text contrasts on blue hero if used in styles.css */
+    .on-grid-hero .btn-light{background:#fff;border-color:#fff;color:#0d6efd}
+    .on-grid-hero .btn-outline-light{border-color:#fff;color:#fff}
+    .on-grid-hero .btn-outline-light:hover{background:#fff;color:#0d6efd}
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+<nav class="navbar navbar-expand-lg sticky-top bg-white shadow-sm main-nav">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+      <img src="assets/utc logo.png" alt="UTC Solar Logo" class="brand-logo"  width="80" height="80"/>
+      <span class="brand-name">UTC Solar</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navCollapse">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navCollapse">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Our Offerings</a>
+        <ul class="dropdown-menu">
+  <li><a class="dropdown-item" href="residential.html">Residential</a></li>
+  <li><a class="dropdown-item" href="commercial.html">Commercial</a></li>
+  <li><a class="dropdown-item" href="society.html">Housing Societies</a></li>
+  <li><a class="dropdown-item" href="cleaning-maintenance.html">Cleaning &amp; Maintenance</a></li>
+</ul>
+
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Solar Solutions</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="on-grid.html">On Grid Solar</a></li>
+            <li><a class="dropdown-item" href="off-grid.html">Off Grid Solar</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="index.html#calculator">Solar Calculator</a></li>
+        <li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li>
+        <li class="nav-item">
+          <a class="nav-link btn btn-warning ms-lg-2 text-dark fw-bold" href="residential.html#lead-form">Signup for Free Electricity</a>
+        </li>
+        <li class="nav-item"><a class="nav-link btn btn-success ms-lg-2 text-white" id="whatsappCTA" target="_blank">WhatsApp</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <!-- Hero (kept same pattern as on-grid) -->
+  <header class="on-grid-hero">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <h1 class="display-6 fw-bold">Off-Grid Solar with Battery</h1>
+          <p class="lead opacity-75">Stand-alone systems for places without a reliable grid. Power your essentials day & night.</p>
+          <div class="d-flex gap-2 flex-wrap">
+            <a href="#about" class="btn btn-light">About UTC</a>
+            <a href="#overview" class="btn btn-outline-light">How it works</a>
+            <a href="#capacity-table" class="btn btn-outline-light">Capacity & ROI</a>
+            <a href="#lead-form-right" class="btn btn-success">Free Consultation</a>
+          </div>
+        </div>
+        <div class="col-lg-6 text-center">
+          <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=1200&auto=format&fit=crop" class="img-fluid rounded-3 shadow" alt="Off Grid Solar Hero">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Soft blue band to mirror on-grid rhythm -->
+  <div class="section-soft-blue py-5">
+    <section id="overview" class="container">
+      <div class="row g-4">
+        <!-- Left content -->
+        <div class="col-lg-7">
+          <!-- About UTC Solar -->
+          <div id="about" class="on-grid-card p-3 p-md-4">
+            <h3 class="fw-bold mb-3">About UTC Solar</h3>
+            <p><strong>UTC Solar</strong> was founded in 2015 to accelerate mass solar adoption in India. We’ve helped <strong>25,000+ homes</strong> go solar and support housing societies—saving customers up to <strong>90%</strong> on monthly bills.</p>
+            <ul class="mb-0">
+              <li>Free solar consultation services</li>
+              <li>Premium prefabricated mounting structures (resilient up to ~<strong>170 km/h</strong>)</li>
+              <li>Easy, <strong>10-minute</strong> loan approval; multiple EMI schemes (incl. zero-cost)</li>
+              <li>3D rooftop model within ~15 minutes of site survey</li>
+              <li><strong>5-year AMC</strong> contract available</li>
+            </ul>
+          </div>
+
+          <!-- Overview -->
+          <div class="on-grid-card alt p-3 p-md-4 mt-4">
+            <h4 class="fw-bold">Overview — What is Off-Grid?</h4>
+            <p>An off-grid (stand-alone) solar system is <strong>not connected to the grid</strong>. It operates like an independent island composed of:</p>
+            <ul class="mb-0">
+              <li>Solar panels (modules)</li>
+              <li>Mounting structures</li>
+              <li>Batteries</li>
+              <li>Solar charge controller</li>
+              <li>Solar inverter</li>
+              <li>Solar accessories</li>
+            </ul>
+          </div>
+
+          <!-- Working flow -->
+          <div class="on-grid-card p-3 p-md-4 mt-4">
+            <h4 class="fw-bold">Working — Flowchart</h4>
+            <div class="flow-step mb-2">Panels absorb sunlight → generate DC</div><div class="flow-arrow">⇩</div>
+            <div class="flow-step mb-2">DC goes to a combiner box</div><div class="flow-arrow">⇩</div>
+            <div class="flow-step mb-2">To the <strong>charge controller</strong> (charges batteries & feeds inverter)</div><div class="flow-arrow">⇩</div>
+            <div class="flow-step mb-2">Off-grid inverter converts DC → AC (most include BMS)</div><div class="flow-arrow">⇩</div>
+            <div class="flow-step">AC powers household appliances</div>
+          </div>
+
+          <!-- Components -->
+          <div class="on-grid-card alt p-3 p-md-4 mt-4">
+            <h4 class="fw-bold">Off-Grid Components &amp; Working</h4>
+            <p><strong>#1. Solar panels</strong> — Mono/poly; both make DC. Avoid shading at installation.</p>
+            <p><strong>#2. Solar inverter</strong> — Converts DC to AC for loads; the heart of the system.</p>
+            <p><strong>#3. Batteries</strong> — Store excess daytime generation; supply power at night.</p>
+            <p><strong>#4. Charge controller</strong> — Regulates charging, feeds the inverter, manages flow.</p>
+            <p><strong>#5. Mounting structures</strong> — Hot-dip galvanized; designed for optimal tilt.</p>
+            <p class="mb-0"><strong>#6. Accessories</strong> — DC/AC cables & combiner boxes, MC4 connectors, earthing, conduit trays, lightning arrester.</p>
+          </div>
+
+          <!-- Capacity table -->
+          <div class="on-grid-card p-3 p-md-4 mt-4" id="capacity-table">
+            <h4 class="fw-bold">Off-Grid Systems — Capacities &amp; Units</h4>
+            <div class="table-responsive">
+              <table class="table table-bordered align-middle">
+                <thead class="table-light">
+                  <tr><th>Capacity</th><th>Units / day (avg)</th><th>Units / year (avg)</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>1 kW</td><td>~4</td><td>~1440</td></tr>
+                  <tr><td>2 kW</td><td>~8</td><td>~2880</td></tr>
+                  <tr><td>3 kW</td><td>~12</td><td>~4320</td></tr>
+                  <tr><td>4 kW</td><td>~16</td><td>~5760</td></tr>
+                  <tr><td>5 kW</td><td>~20</td><td>~7200</td></tr>
+                  <tr><td>10 kW</td><td>~40</td><td>~14400</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="small text-muted mb-0">Higher capacity ⇒ more units. Choose to match your load & backup needs.</p>
+          </div>
+
+          <!-- Cost & ROI -->
+          <div class="on-grid-card alt p-3 p-md-4 mt-4">
+            <h4 class="fw-bold">Cost &amp; ROI</h4>
+            <p>All-inclusive off-grid pricing (incl. batteries) typically ranges <strong>₹85–100/Wp</strong>, mainly driven by backup hours:</p>
+            <ul>
+              <li>Short backup (30–60 min): smaller batteries → lower cost</li>
+              <li>Long backup (6–7 hrs): larger batteries → higher cost</li>
+            </ul>
+            <p class="mb-0">Typical payback: <strong>~6–7 years</strong> (batteries add cost). Still often more economical long-term than remote fossil-fuel grid power.</p>
+          </div>
+
+          <!-- Benefits -->
+          <div class="on-grid-card p-3 p-md-4 mt-4">
+            <h4 class="fw-bold">Benefits of Stand-Alone (Off-Grid) Power</h4>
+            <ul class="mb-0">
+              <li>The only viable option where there’s <strong>no grid</strong> (rural/agri/remote)</li>
+              <li><strong>Clean &amp; green</strong> power—zero tailpipe emissions</li>
+              <li>Beats the <strong>high, volatile cost</strong> of fossil-fuel grid electricity over time</li>
+            </ul>
+          </div>
+
+          <!-- Conclusion -->
+          <div class="on-grid-card alt p-3 p-md-4 mt-4">
+            <h4 class="fw-bold">Conclusion</h4>
+            <p>An off-grid system is ideal where grid power isn’t available. While payback takes ~6–7 years due to batteries, it’s justified against high fossil-fuel grid costs—and keeps your home sustainably powered.</p>
+          </div>
+
+          <!-- FAQs -->
+          <div class="on-grid-card p-3 p-md-4 mt-4">
+            <h4 class="fw-bold">FAQs</h4>
+            <div class="accordion" id="offGridFaq">
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#fq1">1) What is an off-grid solar system?</button>
+                </h2>
+                <div id="fq1" class="accordion-collapse collapse show">
+                  <div class="accordion-body">
+                    A stand-alone system that works independently from the grid. Panels generate DC; a charge controller powers loads & charges batteries; stored energy runs the house at night.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#fq2">2) What is the main drawback?</button>
+                </h2>
+                <div id="fq2" class="accordion-collapse collapse">
+                  <div class="accordion-body">
+                    Cost: with batteries, typical price is <strong>₹85–100/Wp</strong>, and payback is ~<strong>6–7 years</strong>.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#fq3">3) How does an off-grid system work?</button>
+                </h2>
+                <div id="fq3" class="accordion-collapse collapse">
+                  <div class="accordion-body">
+                    Panels → DC combiner → charge controller → (charges batteries & feeds inverter) → inverter converts to AC → AC powers the load (most modern inverters include BMS).
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sidebar form (sticky) -->
+        <div class="col-lg-5" id="lead-form-right">
+          <div class="card consult-card sidebar-sticky shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title mb-2">Get a Free Consultation</h5>
+              <p class="small text-muted">We’ll evaluate if off-grid is right for your site and loads.</p>
+
+              <form id="offGridLead" novalidate>
+                <div class="mb-2">
+                  <label class="form-label">Full Name</label>
+                  <input class="form-control" id="ofgName" required>
+                </div>
+                <div class="mb-2">
+                  <label class="form-label">WhatsApp Number</label>
+                  <input class="form-control" id="ofgPhone" pattern="\d{10}" placeholder="10-digit mobile" required>
+                </div>
+                <div class="mb-2">
+                  <label class="form-label">City</label>
+                  <select class="form-select city-dd" id="ofgCity" required></select>
+                </div>
+                <div class="mb-2">
+                  <label class="form-label">Required Backup (hrs)</label>
+                  <input class="form-control" id="ofgBackup" type="number" min="1" max="12" value="4" required>
+                </div>
+                <div class="form-check mb-2">
+                  <input class="form-check-input" type="checkbox" id="ofgConsent" checked required>
+                  <label class="form-check-label small" for="ofgConsent">I agree to UTC Solar’s terms &amp; privacy</label>
+                </div>
+
+                <div class="d-grid gap-2">
+                  <button class="btn btn-primary w-100" type="button" id="offGridRequest">Request Call</button>
+                  <button class="btn btn-success w-100" type="button" id="offGridLeadWA">Chat on WhatsApp</button>
+                </div>
+                <div class="form-text mt-2">No redirects on field click. WhatsApp opens only via the green button.</div>
+              </form>
+            </div>
+          </div>
+        </div>
+        <!-- /Sidebar -->
+      </div>
+    </section>
+  </div>
+
+  <!-- Gray band to echo on-grid rhythm -->
+  <div class="section-soft-gray">
+    <div class="container py-4"><!-- spacer to create a gentle visual break --></div>
+  </div>
+
+<footer class="footer-utc pt-5 pb-4">
+  <div class="container">
+
+    <!-- Brand + Tagline + Contact -->
+    <div class="row align-items-start brand-row g-4 mb-4">
+      <div class="col-lg-5">
+        <div class="d-flex align-items-center gap-3 brand-block mb-3">
+          <img src="assets/utc logo.png" alt="UTC Solar Logo">
+          <div class="brand-title">UTC Solar</div>
+        </div>
+
+        <!-- Tagline in the same color as Quick Links -->
+        <p class="small mb-4 link-light-80">
+          Rooftop solar made simple. We don't just<br>
+          sell solar — we give you peace of mind.
+        </p>
+
+        <!-- Contact quick actions -->
+        <div class="contact d-flex flex-wrap align-items-center gap-3 mb-2">
+          <a href="tel:918668353906" class="d-inline-flex align-items-center gap-2">
+            <span>📞</span> <span>8668353906</span>
+          </a>
+          <a href="mailto:utcrtm@gmail.com" class="d-inline-flex align-items-center gap-2">
+            <span>✉️</span> <span>utcrtm@gmail.com</span>
+          </a>
+        </div>
+
+        <!-- Social (optional) -->
+        <div class="social d-flex">
+          <a aria-label="Facebook" href="#!">f</a>
+          <a aria-label="YouTube" href="#!">▶</a>
+          <a aria-label="Instagram" href="#!">◎</a>
+          <a aria-label="LinkedIn" href="#!">in</a>
+        </div>
+      </div>
+
+      <!-- Our Solutions -->
+      <div class="col-6 col-lg-3">
+        <h6 class="footer-heading">Our Solutions</h6>
+        <ul class="list-unstyled mb-0">
+          <li><a href="residential.html">Residential</a></li>
+          <li><a href="commercial.html">Commercial</a></li>
+          <li><a href="society.html">Housing Society</a></li>
+          <li><a href="on-grid.html">On-Grid Solar</a></li>
+          <li><a href="off-grid.html">Off-Grid Solar</a></li>
+        </ul>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-6 col-lg-4">
+        <h6 class="footer-heading">Quick Links</h6>
+        <ul class="list-unstyled mb-3">
+          <li><a class="link-light-80" href="index.html#calculator">Solar Calculator</a></li>
+          <li><a class="link-light-80" href="residential.html#lead-form">Signup for Free Electricity</a></li>
+          <li><a class="link-light-80" href="index.html#pricing">Plans</a></li>
+          <li><a class="link-light-80" href="careers.html">Careers</a></li>
+          <li><a class="link-light-80" href="index.html#contact">Contact</a></li>
+        </ul>
+
+        <!-- Address in the same color as Quick Links -->
+        <h6 class="footer-heading">Address</h6>
+        <p class="small mb-0 link-light-80">
+          7, Bawadi Ki Chal, Near Alkapuri Tempo Stand,<br>
+          Ratlam, MP 457001
+        </p>
+      </div>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="bar d-flex flex-wrap justify-content-between align-items-center">
+      <span>© <span id="utcYear"></span> UTC Solar. All rights reserved.</span>
+      <span>PM Surya Ghar • Solar Vault™ structure • 160 km/h rating</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // year in footer
+  (function(){ 
+    const el = document.getElementById('utcYear'); 
+    if (el) el.textContent = new Date().getFullYear(); 
+  })();
+</script>
+
+  <a class="wa-float" id="waFloat" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Page-scoped JS: strip any existing listeners; bind ONLY to buttons -->
+  <script>
+    (function() {
+      const WA_NUMBER = "918668353906"; // +91-8668353906
+
+      document.addEventListener('DOMContentLoaded', async () => {
+        const year = document.getElementById('year'); if (year) year.textContent = new Date().getFullYear();
+
+        // Clone the form to remove any pre-attached listeners
+        const form = document.getElementById('offGridLead');
+        const formParent = form.parentNode;
+        const cleanForm = form.cloneNode(true);
+        formParent.replaceChild(cleanForm, form);
+
+        // Block bubbling to global click handlers from inputs
+        const scope = document.getElementById('lead-form-right');
+        scope.addEventListener('click', (e) => {
+          const tag = e.target.tagName.toLowerCase();
+          if (['input','select','textarea','label'].includes(tag)) e.stopPropagation();
+        }, true);
+
+        // Populate cities from data.json (fallback list)
+        async function loadCities() {
+          const sel = document.getElementById('ofgCity');
+          try {
+            const res = await fetch('data.json', { cache: 'no-store' });
+            const data = await res.json();
+            const tariffs = (data && data.tariffs) ? data.tariffs : [];
+            if (Array.isArray(tariffs) && tariffs.length) {
+              tariffs.forEach(t => {
+                const opt = document.createElement('option');
+                opt.value = t.city;
+                opt.textContent = t.city + ' — ₹' + t.tariff + '/kWh';
+                sel.appendChild(opt);
+              });
+              return;
+            }
+          } catch(e) {}
+          ['Delhi','Mumbai','Bengaluru','Pune'].forEach(c => {
+            const opt = document.createElement('option');
+            opt.value = c; opt.textContent = c;
+            document.getElementById('ofgCity').appendChild(opt);
+          });
+        }
+
+        function valid() {
+          const name = document.getElementById('ofgName').value.trim();
+          const phone = document.getElementById('ofgPhone').value.trim();
+          const city = document.getElementById('ofgCity').value;
+          const backup = document.getElementById('ofgBackup').value.trim();
+          return !!(name && /^\d{10}$/.test(phone) && city && backup);
+        }
+
+        function waUrl() {
+          const name = document.getElementById('ofgName').value.trim();
+          const phone = document.getElementById('ofgPhone').value.trim();
+          const city = document.getElementById('ofgCity').value;
+          const backup = document.getElementById('ofgBackup').value.trim();
+          const consent = document.getElementById('ofgConsent').checked ? 'Yes' : 'No';
+          const msg = `New Consultation Request — Off-Grid\n` +
+                      `Name: ${name}\n` +
+                      `WhatsApp: ${phone}\n` +
+                      `City: ${city}\n` +
+                      `Backup: ${backup} hrs\n` +
+                      `Consent: ${consent}`;
+          return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
+        }
+
+        await loadCities();
+
+        // Bind ONLY to buttons
+        document.getElementById('offGridLeadWA').addEventListener('click', (e) => {
+          e.preventDefault();
+          if (!valid()) { alert('Please complete all required fields correctly.'); return; }
+          window.open(waUrl(), '_blank');
+        });
+
+        document.getElementById('offGridRequest').addEventListener('click', (e) => {
+          e.preventDefault();
+          if (!valid()) { alert('Please complete all required fields correctly.'); return; }
+          alert('Thanks! Our consultant will call you shortly.');
+        });
+      });
+    })();
+  </script>
+
+  <!-- Site-wide JS last -->
+  <script src="script.js"></script>
+</body>
+</html>

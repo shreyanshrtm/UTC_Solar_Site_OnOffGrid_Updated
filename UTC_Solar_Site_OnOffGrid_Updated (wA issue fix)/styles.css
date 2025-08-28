@@ -1,0 +1,56 @@
+
+:root{ --ink:#0B131F; --ink2:#2C3045; --muted:#5D627C; --brand:#101F9D; }
+body{ font-family: 'Poppins', sans-serif; color:var(--ink); }
+.brand-logo{ object-fit: contain; border-radius: 8px; }
+.brand-name{ font-weight:800; letter-spacing:.5px; }
+.main-nav .nav-link{ font-weight:600; }
+.hero{ background: radial-gradient(1200px 600px at 80% -50%, #EBF3FF 0%, rgba(255,255,255,0) 70%) #fff; }
+.hero-logo{ max-width: 380px; }
+.inner-hero{ background:#F8FAFF; }
+.step{ background:#fff; border:1px solid #E6ECFA; border-radius:12px; padding:20px; height:100%; }
+.step span{ display:inline-flex; width:32px; height:32px; border-radius:50%; align-items:center; justify-content:center; background:#EEF2FF; margin-bottom:6px; font-weight:700; color:var(--brand); }
+.result-tile{ background:#fff; border:1px solid #E6ECFA; border-radius:12px; padding:14px; }
+.result-tile .label{ font-size:.85rem; color:var(--muted); }
+.result-tile .value{ font-size:1.4rem; font-weight:700; }
+.pricing-card .display-6{ font-weight:800; }
+footer a{ color:var(--ink2); }
+footer a:hover{ text-decoration: underline; }
+/* WhatsApp floating button */
+.wa-float{ position: fixed; right: 16px; bottom: 16px; width: 56px; height: 56px; border-radius: 50%; background: #25D366; color:#fff; display:flex; align-items:center; justify-content:center; font-size:28px; z-index: 1000; box-shadow: 0 6px 18px rgba(0,0,0,0.2); }
+/* Consultation split */
+.consult-split { background: radial-gradient(900px 450px at -10% 10%, #0e35ff14 0%, transparent 60%), linear-gradient(120deg, #0B1E7A 0%, #0A2F7F 50%, #051B4F 100%); }
+.consult-copy { color: #fff; }
+.consult-copy .highlight { color: #25D0FF; font-weight: 800; }
+.consult-card { border-radius: 16px; border: 1px solid #E6ECFA; box-shadow: 0 8px 24px rgba(0,0,0,.08); }
+.chip-group { display: flex; flex-wrap: wrap; gap: .5rem; }
+.chip { border: 1px solid #DDE3F7; background: #fff; border-radius: 10px; padding: .45rem .75rem; font-weight: 600; font-size: .95rem; }
+.chip.active { background: #E9F5FF; border-color: #9ED8FF; color: #0B5ED7; }
+.btn-cta { background: #10BDF2; border: none; border-radius: 10px; color: #fff; font-weight: 800; padding: .8rem 1rem; }
+.btn-cta:hover { filter: brightness(.95); }
+/* ===== Commercial Extended additions (hero, slider, calculator) ===== */
+.utc-cm-hero{ position:relative; padding:5rem 0 6rem; color:#fff; background: radial-gradient(1200px 600px at 80% -50%, #0a3cff20 0%, rgba(0,0,0,0) 70%), linear-gradient(97.83deg, #101F9D 6.22%, #11111C 87.68%); }
+.utc-cm-hero .text-cyan { color: #25D0FF; }
+.section-triangle{ width:0; height:0; margin:16px auto 0; border-left:26px solid transparent; border-right:26px solid transparent; border-top:26px solid #101F9D; opacity:.7; }
+.cm-section-7 .card{ border-radius:12px; border:1px solid #E6ECFA; }
+.cm-section-7 .card img{ object-fit:cover; }
+/* Slider */
+.slider-wrap{ position:relative; overflow:hidden; }
+.slider-track{ display:flex; transition:transform .6s ease; }
+.slide{ min-width:100%; }
+.slider-dots{ display:flex; gap:.4rem; justify-content:center; margin-top:.75rem; }
+.slider-dot{ width:8px; height:8px; border-radius:50%; background:#DDE3F7; }
+.slider-dot.active{ background:#101F9D; }
+/* Calculator */
+.calc-card{ border:1px solid #E6ECFA; border-radius:12px; }
+.calc-hint{ font-size:.85rem; color:#5D627C; }
+.result-box{ background:#F8FBFF; border:1px dashed #CFE1FF; border-radius:12px; padding:1rem; }
+.result-box .big{ font-size:1.4rem; font-weight:800; }
+
+
+/* ==== On Grid Solar page styles ==== */
+.on-grid-hero{background:linear-gradient(97.83deg,#101F9D 6.22%,#11111C 87.68%); color:#fff; padding:4rem 0 5rem;}
+.on-grid-card{border:1px solid #E6ECFA; border-radius:12px; background:#fff;}
+.on-grid-step{background:#F7FAFF; border-radius:12px; padding:1rem; border:1px dashed #CFE1FF;}
+.on-grid-icon{width:56px;height:56px;object-fit:contain;}
+.table-on-grid td,.table-on-grid th{border:1px solid #000; font-size:.95rem; padding:.5rem .75rem; vertical-align:middle;}
+.badge-cap{background:#EAF2FF;color:#0B5ED7;font-weight:700}

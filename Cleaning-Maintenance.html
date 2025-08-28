@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cleaning & Maintenance — UTC Solar</title>
+  <meta name="description" content="Professional solar panel cleaning & preventive maintenance. Monthly, quarterly and one-time packages for homes & housing societies.">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* small helpers to match existing pages */
+    .inner-hero{background:#0d6efd;color:#fff}
+    .sidebar-sticky{position:sticky;top:90px}
+    .consult-card .btn{height:46px}
+    .package .badge{vertical-align:middle}
+  </style>
+
+</head>
+<body>
+  <!-- Navbar (interlinked; adds Cleaning & Maintenance under Our Offerings) -->
+  <nav class="navbar navbar-expand-lg sticky-top bg-white shadow-sm main-nav">
+  <div class="container">
+    <!-- Brand -->
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+      <img src="assets/utc logo.png" alt="UTC Solar" class="brand-logo" />
+      <span class="brand-name">UTC Solar</span>
+    </a>
+
+    <!-- Toggler -->
+    <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navCollapse"
+            aria-controls="navCollapse" aria-expanded="false"
+            aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu -->
+    <div class="collapse navbar-collapse" id="navCollapse">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+            Our Offerings
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="residential.html">Residential</a></li>
+            <li><a class="dropdown-item" href="commercial.html">Commercial</a></li>
+            <li><a class="dropdown-item" href="society.html">Housing Societies</a></li>
+            <li><a class="dropdown-item" href="cleaning-maintenance.html">Cleaning & Maintenance</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+            Solar Solutions
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="on-grid.html">On Grid Solar</a></li>
+            <li><a class="dropdown-item" href="off-grid.html">Off Grid Solar</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="index.html#calculator">Solar Calculator</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="careers.html">Careers</a>
+        </li>
+
+        <!-- CTAs as proper nav items -->
+        <li class="nav-item">
+          <a class="btn btn-warning nav-cta text-dark fw-semibold ms-lg-2"
+             href="residential.html#lead-form">
+            <span class="d-none d-xl-inline">Signup for Free Electricity</span>
+            <span class="d-xl-none">Free Electricity</span>
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="btn btn-success nav-cta text-white ms-lg-1"
+             id="whatsappCTA" target="_blank" href="#">
+            WhatsApp
+          </a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <!-- Hero -->
+  <header class="inner-hero">
+    <div class="container py-5 text-center text-md-start">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <h1 class="fw-bold mb-2">Cleaning &amp; Maintenance</h1>
+          <p class="lead mb-0">Keep generation high with professional cleaning and preventive checks. Monthly, quarterly, or one-time.</p>
+        </div>
+        <div class="col-lg-5 text-lg-end">
+          <img src="assets/utc-logo.png" alt="UTC Solar" class="img-fluid" style="max-width:180px">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Content + Quote form -->
+  <main class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Left content -->
+        <div class="col-lg-7">
+          <section class="mb-4">
+            <h2 class="h4 fw-bold">Service Options</h2>
+            <p class="text-muted">Choose a plan that matches dust levels, roof access, and your system size. All visits use soft water / approved cleaners and include a quick visual health check of panels, cabling, and structure.</p>
+          </section>
+
+          <section class="mb-4">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="card package h-100">
+                  <div class="card-body">
+                    <h5 class="card-title">Monthly Clean</h5>
+                    <p class="small text-muted mb-2">For dusty cities or near traffic/construction.</p>
+                    <ul class="mb-3">
+                      <li>1 visit / month</li>
+                      <li>Deionized water / glass-safe agent</li>
+                      <li>Bird-droppings removal</li>
+                      <li>Quick BOS check</li>
+                    </ul>
+                    <div><span class="badge bg-primary">Popular</span></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-md-6">
+                <div class="card package h-100">
+                  <div class="card-body">
+                    <h5 class="card-title">Quarterly Clean</h5>
+                    <p class="small text-muted mb-2">For moderate dust or societies with housekeeping.</p>
+                    <ul class="mb-3">
+                      <li>1 visit / quarter</li>
+                      <li>Glass & frame wipe + rinse</li>
+                      <li>Structure & fastener visual check</li>
+                      <li>Generation trend review</li>
+                    </ul>
+                    <div><span class="badge bg-success">Value</span></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12">
+                <div class="card package">
+                  <div class="card-body">
+                    <h5 class="card-title">One-time Deep Clean</h5>
+                    <p class="small text-muted mb-2">Pre-monsoon / post-construction clean or when generation drops.</p>
+                    <ul class="mb-0">
+                      <li>Stubborn stain removal (as feasible)</li>
+                      <li>String-wise basic health check</li>
+                      <li>Before / After photo report</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <h2 class="h5 fw-bold">Indicative Packages*</h2>
+            <div class="table-responsive">
+              <table class="table table-bordered align-middle">
+                <thead class="table-light">
+                  <tr>
+                    <th>Plan</th>
+                    <th>Up to 3 kW</th>
+                    <th>4–7 kW</th>
+                    <th>8–10 kW</th>
+                    <th>Society (per 10 kW)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Monthly</td><td>₹699 / visit</td><td>₹999 / visit</td><td>₹1,299 / visit</td><td>₹1,499 / visit</td></tr>
+                  <tr><td>Quarterly</td><td>₹899 / visit</td><td>₹1,199 / visit</td><td>₹1,499 / visit</td><td>₹1,699 / visit</td></tr>
+                  <tr><td>One-time</td><td>₹1,499</td><td>₹1,999</td><td>₹2,499</td><td>₹2,999</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="small text-muted">*Final quote varies by roof access, water source, height, and location.</div>
+          </section>
+        </div>
+
+        <!-- Right sidebar: Get Quote form -->
+        <div class="col-lg-5">
+          <div class="card consult-card sidebar-sticky shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title mb-1">Get a Quote</h5>
+              <p class="text-muted mb-3">Tell us your system size and frequency. We’ll share a tailored plan & schedule.</p>
+
+              <form id="cmForm" novalidate>
+                <div class="mb-2">
+                  <label class="form-label">Full Name</label>
+                  <input type="text" class="form-control" id="cmName" required>
+                </div>
+                <div class="mb-2">
+                  <label class="form-label">WhatsApp Number</label>
+                  <input type="tel" class="form-control" id="cmPhone" inputmode="numeric" pattern="\d{10}" placeholder="10-digit mobile" required>
+                </div>
+                <div class="mb-2">
+                  <label class="form-label">City</label>
+                  <select class="form-select" id="cmCity" required>
+                    <option value="" selected disabled>Select your city</option>
+                  </select>
+                </div>
+                <div class="mb-2">
+                  <label class="form-label">Pincode</label>
+                  <input type="text" class="form-control" id="cmPincode" pattern="\d{4,6}" placeholder="e.g., 560001" required>
+                </div>
+                <div class="mb-2">
+                  <label class="form-label">Installed Capacity (kW)</label>
+                  <select class="form-select" id="cmCapacityKw" required>
+                    <option value="" disabled selected>Select</option>
+                    <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+                    <option>7</option><option>10</option><option>15</option><option>20</option><option>30</option><option>50</option>
+                  </select>
+                </div>
+                <div class="mb-2">
+                  <label class="form-label">Custom Capacity (kW) <span class="text-muted small">(optional)</span></label>
+                  <input type="number" class="form-control" id="cmCapacityCustom" min="1" step="0.5" placeholder="e.g., 4.5">
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Service Type</label>
+                  <div class="d-flex gap-3">
+                    <div class="form-check"><input class="form-check-input" type="radio" name="cmType" id="cmTypeMonthly" value="Monthly" checked><label class="form-check-label" for="cmTypeMonthly">Monthly</label></div>
+                    <div class="form-check"><input class="form-check-input" type="radio" name="cmType" id="cmTypeQuarterly" value="Quarterly"><label class="form-check-label" for="cmTypeQuarterly">Quarterly</label></div>
+                    <div class="form-check"><input class="form-check-input" type="radio" name="cmType" id="cmTypeOnetime" value="One-time"><label class="form-check-label" for="cmTypeOnetime">One-time</label></div>
+                  </div>
+                </div>
+                <div class="form-check mb-3">
+                  <input class="form-check-input" type="checkbox" id="cmConsent" checked>
+                  <label class="form-check-label" for="cmConsent">I agree to UTC Solar’s terms &amp; privacy</label>
+                </div>
+
+                <div class="d-grid gap-2">
+                  <button type="button" class="btn btn-primary" id="cmRequest">Request Quote</button>
+                  <button type="button" class="btn btn-success" id="cmWhatsApp">
+                    <i class="fa-brands fa-whatsapp me-2"></i>Chat on WhatsApp
+                  </button>
+                </div>
+                <div class="form-text mt-2">WhatsApp opens only via the green button. Field clicks will not redirect.</div>
+              </form>
+            </div>
+          </div>
+        </div>
+        <!-- /Right sidebar -->
+      </div>
+    </div>
+  </main>
+
+ <footer class="footer-utc pt-5 pb-4">
+  <div class="container">
+
+    <!-- Brand + Tagline + Contact -->
+    <div class="row align-items-start brand-row g-4 mb-4">
+      <div class="col-lg-5">
+        <div class="d-flex align-items-center gap-3 brand-block mb-3">
+          <img src="assets/utc logo.png" alt="UTC Solar Logo">
+          <div class="brand-title">UTC Solar</div>
+        </div>
+
+        <!-- Tagline in the same color as Quick Links -->
+        <p class="small mb-4 link-light-80">
+          Rooftop solar made simple. We don't just<br>
+          sell solar — we give you peace of mind.
+        </p>
+
+        <!-- Contact quick actions -->
+        <div class="contact d-flex flex-wrap align-items-center gap-3 mb-2">
+          <a href="tel:918668353906" class="d-inline-flex align-items-center gap-2">
+            <span>📞</span> <span>8668353906</span>
+          </a>
+          <a href="mailto:utcrtm@gmail.com" class="d-inline-flex align-items-center gap-2">
+            <span>✉️</span> <span>utcrtm@gmail.com</span>
+          </a>
+        </div>
+
+        <!-- Social (optional) -->
+        <div class="social d-flex">
+          <a aria-label="Facebook" href="#!">f</a>
+          <a aria-label="YouTube" href="#!">▶</a>
+          <a aria-label="Instagram" href="#!">◎</a>
+          <a aria-label="LinkedIn" href="#!">in</a>
+        </div>
+      </div>
+
+      <!-- Our Solutions -->
+      <div class="col-6 col-lg-3">
+        <h6 class="footer-heading">Our Solutions</h6>
+        <ul class="list-unstyled mb-0">
+          <li><a href="residential.html">Residential</a></li>
+          <li><a href="commercial.html">Commercial</a></li>
+          <li><a href="society.html">Housing Society</a></li>
+          <li><a href="on-grid.html">On-Grid Solar</a></li>
+          <li><a href="off-grid.html">Off-Grid Solar</a></li>
+        </ul>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-6 col-lg-4">
+        <h6 class="footer-heading">Quick Links</h6>
+        <ul class="list-unstyled mb-3">
+          <li><a class="link-light-80" href="index.html#calculator">Solar Calculator</a></li>
+          <li><a class="link-light-80" href="residential.html#lead-form">Signup for Free Electricity</a></li>
+          <li><a class="link-light-80" href="index.html#pricing">Plans</a></li>
+          <li><a class="link-light-80" href="careers.html">Careers</a></li>
+          <li><a class="link-light-80" href="index.html#contact">Contact</a></li>
+        </ul>
+
+        <!-- Address in the same color as Quick Links -->
+        <h6 class="footer-heading">Address</h6>
+        <p class="small mb-0 link-light-80">
+          7, Bawadi Ki Chal, Near Alkapuri Tempo Stand,<br>
+          Ratlam, MP 457001
+        </p>
+      </div>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="bar d-flex flex-wrap justify-content-between align-items-center">
+      <span>© <span id="utcYear"></span> UTC Solar. All rights reserved.</span>
+      <span>PM Surya Ghar • Solar Vault™ structure • 160 km/h rating</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // year in footer
+  (function(){ 
+    const el = document.getElementById('utcYear'); 
+    if (el) el.textContent = new Date().getFullYear(); 
+  })();
+</script>
+
+
+  <a class="wa-float" id="waFloat" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Page-scoped JS: loads cities & WA number from data.json; binds ONLY to buttons -->
+  <script>
+    (function() {
+      let WA_NUMBER = "918668353906"; // fallback
+
+      async function loadFromDataJson() {
+        try {
+          const res = await fetch('data.json', { cache: 'no-store' });
+          const data = await res.json();
+
+          // WhatsApp number from branding if available
+          if (data && data.branding && data.branding.whatsappNumber) {
+            WA_NUMBER = String(data.branding.whatsappNumber).replace(/[^0-9]/g,'') || WA_NUMBER;
+          }
+
+          // Populate city dropdown if tariffs present
+          const sel = document.getElementById('cmCity');
+          const tariffs = (data && data.tariffs) ? data.tariffs : [];
+          if (Array.isArray(tariffs) && tariffs.length) {
+            tariffs.forEach(t => {
+              const opt = document.createElement('option');
+              opt.value = t.city;
+              opt.textContent = t.city + ' — ₹' + t.tariff + '/kWh';
+              sel.appendChild(opt);
+            });
+            return;
+          }
+        } catch(e) {}
+        // Fallback list
+        ['Delhi','Mumbai','Bengaluru','Pune','Hyderabad','Chennai'].forEach(c => {
+          const opt = document.createElement('option');
+          opt.value = c; opt.textContent = c;
+          document.getElementById('cmCity').appendChild(opt);
+        });
+      }
+
+      function validate() {
+        const name = document.getElementById('cmName').value.trim();
+        const phone = document.getElementById('cmPhone').value.trim();
+        const city = document.getElementById('cmCity').value;
+        const pin  = document.getElementById('cmPincode').value.trim();
+        const cap  = document.getElementById('cmCapacityKw').value;
+        if (!name || !/^\d{10}$/.test(phone) || !city || !/^\d{4,6}$/.test(pin) || !cap) return false;
+        return true;
+      }
+
+      function waUrl() {
+        const name = document.getElementById('cmName').value.trim();
+        const phone = document.getElementById('cmPhone').value.trim();
+        const city = document.getElementById('cmCity').value;
+        const pin  = document.getElementById('cmPincode').value.trim();
+        const cap  = document.getElementById('cmCapacityKw').value;
+        const capCustom = document.getElementById('cmCapacityCustom').value.trim();
+        const type = document.querySelector('input[name="cmType"]:checked')?.value || 'Monthly';
+        const consent = document.getElementById('cmConsent').checked ? 'Yes' : 'No';
+
+        const msg = `Cleaning & Maintenance Quote\n` +
+                    `Name: ${name}\n` +
+                    `WhatsApp: ${phone}\n` +
+                    `City: ${city}\n` +
+                    `Pincode: ${pin}\n` +
+                    `Installed Capacity: ${cap} kW${capCustom?` (custom: ${capCustom} kW)`:''}\n` +
+                    `Service Type: ${type}\n` +
+                    `Consent: ${consent}`;
+        return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
+      }
+
+      document.addEventListener('DOMContentLoaded', () => {
+        const y = document.getElementById('year'); if (y) y.textContent = new Date().getFullYear();
+
+        // Remove any pre-attached listeners by cloning the form (defensive)
+        const form = document.getElementById('cmForm');
+        const parent = form.parentNode;
+        const clean = form.cloneNode(true);
+        parent.replaceChild(clean, form);
+
+        // Stop bubbling from inputs to guard against global delegated handlers
+        const scope = parent.closest('.consult-card') || parent;
+        scope.addEventListener('click', (e) => {
+          const t = e.target.tagName.toLowerCase();
+          if (['input','select','textarea','label'].includes(t)) e.stopPropagation();
+        }, true);
+
+        loadFromDataJson();
+
+        // Bind ONLY to these two buttons
+        document.getElementById('cmWhatsApp').addEventListener('click', () => {
+          if (!validate()) { alert('Please complete all required fields correctly.'); return; }
+          window.open(waUrl(), '_blank');
+        });
+
+        document.getElementById('cmRequest').addEventListener('click', () => {
+          if (!validate()) { alert('Please complete all required fields correctly.'); return; }
+          alert('Thanks! We will share your quote shortly.');
+        });
+      });
+    })();
+  </script>
+
+  <!-- Site-wide JS last -->
+  <script src="script.js"></script>
+</body>
+</html>

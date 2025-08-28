@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>On Grid Solar System — Price, Subsidy & ROI | UTC Solar</title>
+  <meta name="description" content="Understand on-grid solar for homes: components, working, prices, subsidy (PM Surya Ghar), and ROI. Get expert consultation from UTC Solar.">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    :root{--utc-primary:#0d6efd}
+    /* sticky sidebar + button height */
+    .sidebar-sticky{position:sticky;top:90px}
+    .consult-card .btn{height:46px}
+
+    /* Soft section bands (mirror off-grid) */
+    .section-soft-blue{background:linear-gradient(180deg,#f6f9ff 0,#fff 100%)}
+    .section-soft-gray{background:linear-gradient(180deg,#fafbfc 0,#fff 100%)}
+
+    /* Tinted cards */
+    .on-grid-card{background:#f7fbff;border:1px solid #e5f0ff;border-radius:.75rem}
+    .on-grid-card.alt{background:#fbfcfe;border-color:#e9eef8}
+
+    /* Block headings in UTC blue */
+    .on-grid-card h2,
+    .on-grid-card h3,
+    .on-grid-card h4,
+    .on-grid-card h5{color:var(--utc-primary)}
+
+    /* Flow visuals */
+    .flow-step{background:#fff;border:1px dashed #d7e5ff;border-radius:.5rem;padding:.75rem 1rem}
+    .flow-arrow{font-size:22px;line-height:1;text-align:center;color:#6c757d}
+
+    .section-divider{height:1px;background:#eee;margin:2rem 0}
+    .table-on-grid thead th{white-space:nowrap}
+
+    /* Hero buttons contrast on hero */
+    .on-grid-hero .btn-light{background:#fff;border-color:#fff;color:var(--utc-primary)}
+    .on-grid-hero .btn-outline-light{border-color:#fff;color:#fff}
+    .on-grid-hero .btn-outline-light:hover{background:#fff;color:var(--utc-primary)}
+  </style>
+</head>
+<body>
+  <!-- Navbar — required order -->
+  <nav class="navbar navbar-expand-lg sticky-top bg-white shadow-sm main-nav">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+      <img src="assets/utc logo.png" alt="UTC Solar Logo" class="brand-logo"  width="80" height="80"/>
+      <span class="brand-name">UTC Solar</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navCollapse">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navCollapse">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Our Offerings</a>
+        <ul class="dropdown-menu">
+  <li><a class="dropdown-item" href="residential.html">Residential</a></li>
+  <li><a class="dropdown-item" href="commercial.html">Commercial</a></li>
+  <li><a class="dropdown-item" href="society.html">Housing Societies</a></li>
+  <li><a class="dropdown-item" href="cleaning-maintenance.html">Cleaning &amp; Maintenance</a></li>
+</ul>
+
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Solar Solutions</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="on-grid.html">On Grid Solar</a></li>
+            <li><a class="dropdown-item" href="off-grid.html">Off Grid Solar</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="index.html#calculator">Solar Calculator</a></li>
+        <li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li>
+        <li class="nav-item">
+          <a class="nav-link btn btn-warning ms-lg-2 text-dark fw-bold" href="residential.html#lead-form">Signup for Free Electricity</a>
+        </li>
+        <li class="nav-item"><a class="nav-link btn btn-success ms-lg-2 text-white" id="whatsappCTA" target="_blank">WhatsApp</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <header class="on-grid-hero">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <h1 class="display-6 fw-bold">On-Grid Solar for Homes</h1>
+          <p class="lead opacity-75">Grid-tied systems with net metering for maximum savings. Break-even typically <strong>3–5 years</strong>.</p>
+          <div class="d-flex gap-2 flex-wrap">
+            <a href="#overviewBand" class="btn btn-light">How it works</a>
+            <a href="#pricingBand" class="btn btn-outline-light">Prices & Subsidy</a>
+            <a href="#consult" class="btn btn-success">Free Consultation</a>
+          </div>
+        </div>
+        <div class="col-lg-6 text-center">
+          <img src="assets/on-grid-hero.png" class="img-fluid rounded-3 shadow" alt="On Grid Solar Hero">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Soft blue band (mirrors Off-Grid) -->
+    <div id="overviewBand" class="section-soft-blue py-5">
+      <section id="overview" class="container">
+        <div class="text-center mb-4">
+          <h2 class="fw-bold" style="color:var(--utc-primary)">What is an On-Grid (Grid-Tied) Solar System?</h2>
+          <p class="text-muted">Connected to the utility grid and backed by a bi-directional meter for <strong>net metering</strong>.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="on-grid-card p-3 p-md-4 h-100">
+              <h5 class="mb-3">About UTC Solar</h5>
+              <p>Founded in 2015 to accelerate mass adoption of solar in India. We’ve served tens of thousands of homes and hundreds of housing societies with:</p>
+              <ul class="mb-0">
+                <li>On-grid rooftop solar for homes &amp; societies</li>
+                <li>After-installation maintenance &amp; care</li>
+                <li>Flexible EMI options</li>
+                <li>Prefabricated mounting structures</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="on-grid-card alt p-3 p-md-4 h-100">
+              <h5 class="mb-3">Overview of On-Grid Systems</h5>
+              <p>On-grid systems are tied to the grid. Most Indian homes with reliable supply choose on-grid for day-to-day needs. Typical capacities: <strong>2 kW, 3 kW, 5 kW, 10 kW</strong> and above.</p>
+              <ul class="mb-0">
+                <li>Solar panels</li>
+                <li>Solar inverter</li>
+                <li>Mounting structures</li>
+                <li>Bi-directional meter</li>
+                <li>Solar accessories</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-divider"></div>
+
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <div class="on-grid-card p-3 p-md-4 h-100">
+              <h5 class="mb-3">How It Works — Step by Step</h5>
+              <div class="flow-step mb-2">Solar panels absorb sunlight → generate DC</div><div class="flow-arrow">⇩</div>
+              <div class="flow-step mb-2">Inverter converts DC to AC</div><div class="flow-arrow">⇩</div>
+              <div class="flow-step mb-2">AC goes to the bi-directional meter</div><div class="flow-arrow">⇩</div>
+              <div class="flow-step mb-2">Meter feeds your home appliances</div><div class="flow-arrow">⇩</div>
+              <div class="flow-step mb-2">Excess units exported to the grid</div><div class="flow-arrow">⇩</div>
+              <div class="flow-step">At night, required units imported back</div>
+              <p class="small text-muted mt-3 mb-0">This exchange via the meter is called <strong>net metering</strong>.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="on-grid-card alt p-3 p-md-4 h-100">
+              <h5 class="mb-3">Components of a Residential On-Grid System</h5>
+              <p><strong>#1. Solar panels</strong> — South-facing rooftops preferred; panels make DC power.</p>
+              <p><strong>#2. Solar inverter</strong> — Converts DC to usable AC for home loads.</p>
+              <p><strong>#3. Mounting structures</strong> — Hot-dip galvanized steel; designed per wind zone &amp; height.</p>
+              <p><strong>#4. Accessories</strong> — AC/DC cables, MC4, DC &amp; AC combiner boxes, earthing, etc.</p>
+              <p class="mb-0"><strong>#5. Bi-directional meter</strong> — Tracks exported &amp; imported energy; required for operation.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-divider"></div>
+
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="on-grid-card p-3 p-md-4 h-100">
+              <h5 class="mb-3">Top Benefits of On-Grid</h5>
+              <ul class="mb-0">
+                <li>Easy to track generation &amp; understand bills</li>
+                <li>Break-even typically <strong>3–5 years</strong>; then 20+ years of low-cost power</li>
+                <li>No batteries required — grid acts as your “battery”</li>
+                <li>No battery replacement costs</li>
+                <li>Most affordable among on/off/hybrid for homes</li>
+                <li>Eligible for <strong>residential subsidy</strong> (with DCR panels)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="on-grid-card alt p-3 p-md-4 h-100">
+              <h5 class="mb-3">Power Outages &amp; Anti-Islanding</h5>
+              <p>For safety, on-grid inverters <strong>shut down during grid failures</strong> (anti-islanding). This protects maintenance personnel. With a reliable grid, on-grid remains the best value.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-divider"></div>
+
+        <div class="on-grid-card p-3 p-md-4">
+          <h5 class="mb-3">Production by System Size (Indicative)</h5>
+          <div class="table-responsive">
+            <table class="table table-bordered align-middle">
+              <thead class="table-light">
+                <tr>
+                  <th>System Size</th>
+                  <th>Monthly Units (avg)</th>
+                  <th>Yearly Units (avg)</th>
+                  <th>Yearly Savings @ ₹8/unit</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>1 kW</td><td>≈ 116</td><td>≈ 1,400</td><td>≈ ₹11,200</td></tr>
+                <tr><td>2 kW</td><td>≈ 232</td><td>≈ 2,800</td><td>≈ ₹22,400</td></tr>
+                <tr><td>3 kW</td><td>≈ 348</td><td>≈ 4,200</td><td>≈ ₹33,600</td></tr>
+                <tr><td>5 kW</td><td>≈ 580</td><td>≈ 7,000</td><td>≈ ₹56,000</td></tr>
+                <tr><td>10 kW</td><td>≈ 1,160</td><td>≈ 14,000</td><td>≈ ₹1,12,000</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Soft gray band for Pricing & Form -->
+    <div id="pricingBand" class="section-soft-gray py-5">
+      <section id="pricing" class="container">
+        <div class="text-center mb-4">
+          <h2 class="fw-bold" style="color:var(--utc-primary)">Price Guide &amp; Subsidy</h2>
+          <p class="text-muted">Indicative; final quote varies by site. Subsidy via <strong>PM Surya Ghar</strong> (DBT after commissioning).</p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Left: tables -->
+          <div class="col-lg-7">
+            <div class="on-grid-card p-3 p-md-4 mb-4">
+              <h5 class="mb-3">On-Grid System Price Range (Without/With Subsidy)</h5>
+              <div class="table-responsive">
+                <table class="table table-bordered align-middle">
+                  <thead class="table-light">
+                    <tr>
+                      <th>Capacity</th>
+                      <th>Cost (Without Subsidy)</th>
+                      <th>Effective (With Subsidy)</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>2 kW</td><td>₹1.51L – ₹2.28L</td><td>₹0.91L – ₹1.68L (₹60,000 subsidy)</td></tr>
+                    <tr><td>3 kW</td><td>₹1.92L – ₹2.63L</td><td>₹1.14L – ₹1.85L (₹78,000 subsidy)</td></tr>
+                    <tr><td>4 kW</td><td>₹2.40L – ₹3.19L</td><td>₹1.62L – ₹2.41L (₹78,000 subsidy)</td></tr>
+                    <tr><td>5 kW</td><td>₹2.87L – ₹4.14L</td><td>₹2.09L – ₹3.36L (₹78,000 subsidy)</td></tr>
+                    <tr><td>7 kW</td><td>₹4.21L – ₹5.39L</td><td>₹3.43L – ₹4.61L (₹78,000 subsidy)</td></tr>
+                    <tr><td>10 kW</td><td>₹5.59L – ₹7.08L</td><td>₹4.81L – ₹6.30L (₹78,000 subsidy)</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="small text-muted mb-0">Pricing varies by panel/inverter type, structures, installer warranties and maintenance scope.</p>
+            </div>
+
+            <div class="on-grid-card alt p-3 p-md-4">
+              <h5 class="mb-3">Subsidy — Conditions &amp; Rates</h5>
+              <ul>
+                <li>Residential installations using <strong>DCR (Made-in-India)</strong> panels</li>
+                <li>Subsidy capped at <strong>₹78,000</strong> for systems above 3 kW (avg monthly consumption &gt; 300 units)</li>
+              </ul>
+              <div class="table-responsive">
+                <table class="table table-bordered align-middle mb-3">
+                  <thead class="table-light">
+                    <tr><th>System Size</th><th>Subsidy</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>1 kW</td><td>₹30,000</td></tr>
+                    <tr><td>2 kW</td><td>₹60,000</td></tr>
+                    <tr><td>3 kW</td><td>₹78,000 (₹60,000 for first 2 kW + ₹18,000 for next 1 kW)</td></tr>
+                    <tr><td>&gt; 3 kW</td><td>₹78,000 (cap)</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="small text-muted mb-0">Housing societies (RWAs) under PM Suryaghar Muft Bijli Yojana: subsidy up to <strong>₹18,000/kW</strong> for common facilities (up to 500 kW).</p>
+            </div>
+
+            <div class="section-divider"></div>
+
+            <div class="on-grid-card p-3 p-md-4">
+              <h5 class="mb-3">ROI Example (India)</h5>
+              <p>Assume a <strong>5 kW</strong> system, effective cost <strong>₹2,80,000</strong> after subsidy. Tariff <strong>₹8/unit</strong>; average monthly consumption <strong>~580–600 units</strong>.</p>
+              <ul>
+                <li>Without solar: bill ≈ ₹4,640–₹4,800 / month</li>
+                <li>With 5 kW on-grid: generation ≈ 580–600 units / month</li>
+                <li>Monthly savings ≈ ₹4,640–₹4,800 ⇒ yearly ≈ <strong>₹55,680</strong></li>
+                <li>Break-even ≈ <strong>4–5 years</strong></li>
+                <li>Next 20 years: savings &gt; <strong>₹11,69,280</strong> (minimum; prices typically rise 3–5%/yr)</li>
+              </ul>
+            </div>
+
+            <div class="section-divider"></div>
+
+            <div class="on-grid-card alt p-3 p-md-4">
+              <h5 class="mb-3">Why UTC Solar</h5>
+              <ul class="mb-0">
+                <li>Prefabricated structures designed to withstand high wind speeds</li>
+                <li>Free rooftop inspection by solar consultants</li>
+                <li>Zero-investment &amp; easy loan options (5-year EMI / 60 installments; zero-cost EMI)</li>
+                <li>We file applications for load change, net meter, subsidy, financing</li>
+                <li>Optional <strong>5-year Annual Maintenance Contract</strong></li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Right: Free Consultation form (sticky) -->
+          <div class="col-lg-5" id="consult">
+            <div class="card consult-card sidebar-sticky shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title mb-1" style="color:var(--utc-primary)">Get a Free Consultation</h5>
+                <p class="text-muted mb-3">We’ll estimate sizing, savings and subsidy eligibility.</p>
+
+                <form id="ogcForm" novalidate>
+                  <div class="mb-3">
+                    <label class="form-label">Full Name</label>
+                    <input type="text" class="form-control" id="ogcName" required>
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">WhatsApp Number</label>
+                    <input type="tel" class="form-control" id="ogcPhone" inputmode="numeric" pattern="\d{10}" placeholder="10-digit mobile" required>
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">City</label>
+                    <select class="form-select" id="ogcCity" required>
+                      <option value="" selected disabled>Select your city</option>
+                    </select>
+                  </div>
+                  <div class="mb-3">
+                    <label class="form-label">Monthly Bill (₹)</label>
+                    <input type="number" class="form-control" id="ogcBill" min="100" step="50" placeholder="3000" required>
+                  </div>
+                  <div class="form-check mb-3">
+                    <input class="form-check-input" type="checkbox" value="yes" id="ogcConsent" checked>
+                    <label class="form-check-label" for="ogcConsent">
+                      I agree to UTC Solar’s terms &amp; privacy
+                    </label>
+                  </div>
+
+                  <div class="d-grid gap-2">
+                    <button type="button" class="btn btn-primary" id="ogcRequest">Request Call</button>
+                    <button type="button" class="btn btn-success" id="ogcWhatsApp" data-action="wa-chat">
+                      Chat on WhatsApp
+                    </button>
+                  </div>
+                  <div class="form-text mt-2">No redirects on field click. WhatsApp opens only via the green button.</div>
+                </form>
+              </div>
+            </div>
+          </div>
+          <!-- /Right -->
+        </div>
+      </section>
+    </div>
+
+    <!-- Regular section for FAQs to finish the rhythm -->
+    <section id="faq" class="container py-5">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold" style="color:var(--utc-primary)">On-Grid FAQs</h2>
+      </div>
+      <div class="accordion" id="onGridFaq">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#q1">1) Will it work during power cuts?</button>
+          </h2>
+          <div id="q1" class="accordion-collapse collapse show">
+            <div class="accordion-body">
+              For safety (anti-islanding), grid-tie inverters shut down when the grid is off. Consider hybrid add-ons if backup is essential.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q2">2) How is the bill calculated?</button>
+          </h2>
+          <div id="q2" class="accordion-collapse collapse">
+            <div class="accordion-body">
+              Net metering: your exports minus imports determine monthly units billed by DISCOM.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#q3">3) What sizes are common?</button>
+          </h2>
+          <div id="q3" class="accordion-collapse collapse">
+            <div class="accordion-body">
+              Most homes use 2–5 kW depending on consumption (and roof area). We’ll size this during consultation.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<footer class="footer-utc pt-5 pb-4">
+  <div class="container">
+
+    <!-- Brand + Tagline + Contact -->
+    <div class="row align-items-start brand-row g-4 mb-4">
+      <div class="col-lg-5">
+        <div class="d-flex align-items-center gap-3 brand-block mb-3">
+          <img src="assets/utc logo.png" alt="UTC Solar Logo">
+          <div class="brand-title">UTC Solar</div>
+        </div>
+
+        <!-- Tagline in the same color as Quick Links -->
+        <p class="small mb-4 link-light-80">
+          Rooftop solar made simple. We don't just<br>
+          sell solar — we give you peace of mind.
+        </p>
+
+        <!-- Contact quick actions -->
+        <div class="contact d-flex flex-wrap align-items-center gap-3 mb-2">
+          <a href="tel:918668353906" class="d-inline-flex align-items-center gap-2">
+            <span>📞</span> <span>8668353906</span>
+          </a>
+          <a href="mailto:utcrtm@gmail.com" class="d-inline-flex align-items-center gap-2">
+            <span>✉️</span> <span>utcrtm@gmail.com</span>
+          </a>
+        </div>
+
+        <!-- Social (optional) -->
+        <div class="social d-flex">
+          <a aria-label="Facebook" href="#!">f</a>
+          <a aria-label="YouTube" href="#!">▶</a>
+          <a aria-label="Instagram" href="#!">◎</a>
+          <a aria-label="LinkedIn" href="#!">in</a>
+        </div>
+      </div>
+
+      <!-- Our Solutions -->
+      <div class="col-6 col-lg-3">
+        <h6 class="footer-heading">Our Solutions</h6>
+        <ul class="list-unstyled mb-0">
+          <li><a href="residential.html">Residential</a></li>
+          <li><a href="commercial.html">Commercial</a></li>
+          <li><a href="society.html">Housing Society</a></li>
+          <li><a href="on-grid.html">On-Grid Solar</a></li>
+          <li><a href="off-grid.html">Off-Grid Solar</a></li>
+        </ul>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-6 col-lg-4">
+        <h6 class="footer-heading">Quick Links</h6>
+        <ul class="list-unstyled mb-3">
+          <li><a class="link-light-80" href="index.html#calculator">Solar Calculator</a></li>
+          <li><a class="link-light-80" href="residential.html#lead-form">Signup for Free Electricity</a></li>
+          <li><a class="link-light-80" href="index.html#pricing">Plans</a></li>
+          <li><a class="link-light-80" href="careers.html">Careers</a></li>
+          <li><a class="link-light-80" href="index.html#contact">Contact</a></li>
+        </ul>
+
+        <!-- Address in the same color as Quick Links -->
+        <h6 class="footer-heading">Address</h6>
+        <p class="small mb-0 link-light-80">
+          7, Bawadi Ki Chal, Near Alkapuri Tempo Stand,<br>
+          Ratlam, MP 457001
+        </p>
+      </div>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="bar d-flex flex-wrap justify-content-between align-items-center">
+      <span>© <span id="utcYear"></span> UTC Solar. All rights reserved.</span>
+      <span>PM Surya Ghar • Solar Vault™ structure • 160 km/h rating</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // year in footer
+  (function(){ 
+    const el = document.getElementById('utcYear'); 
+    if (el) el.textContent = new Date().getFullYear(); 
+  })();
+</script>
+
+
+  <a class="wa-float" id="waFloat" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Page-scoped JS: only the WA button triggers WhatsApp -->
+  <script>
+    (function() {
+      const WA_NUMBER = "918668353906"; // +91-8668353906
+
+      async function loadCities() {
+        const sel = document.getElementById('ogcCity');
+        try {
+          const res = await fetch('data.json', { cache: 'no-store' });
+          const data = await res.json();
+          const tariffs = (data && data.tariffs) ? data.tariffs : [];
+          if (Array.isArray(tariffs) && tariffs.length) {
+            tariffs.forEach(t => {
+              const opt = document.createElement('option');
+              opt.value = t.city;
+              opt.textContent = t.city + ' — ₹' + t.tariff + '/kWh';
+              sel.appendChild(opt);
+            });
+            return;
+          }
+        } catch(e) {}
+        ['Delhi','Mumbai','Bengaluru','Pune'].forEach(c => {
+          const opt = document.createElement('option');
+          opt.value = c; opt.textContent = c;
+          sel.appendChild(opt);
+        });
+      }
+
+      function validateForm() {
+        const name = document.getElementById('ogcName');
+        const phone = document.getElementById('ogcPhone');
+        const city = document.getElementById('ogcCity');
+        const bill = document.getElementById('ogcBill');
+        if (!name.value.trim() || !/^\d{10}$/.test(phone.value) || !city.value || !bill.value) return false;
+        return true;
+      }
+
+      function buildWaUrl() {
+        const name = document.getElementById('ogcName').value.trim();
+        const phone = document.getElementById('ogcPhone').value.trim();
+        const city = document.getElementById('ogcCity').value;
+        const bill = document.getElementById('ogcBill').value.trim();
+        const consent = document.getElementById('ogcConsent').checked ? 'Yes' : 'No';
+        const msg = `New Consultation Request — On-Grid\n` +
+                    `Name: ${name}\n` +
+                    `WhatsApp: ${phone}\n` +
+                    `City: ${city}\n` +
+                    `Bill: ₹${bill}\n` +
+                    `Consent: ${consent}`;
+        return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
+      }
+
+      document.addEventListener('DOMContentLoaded', () => {
+        const y = document.getElementById('year'); if (y) y.textContent = new Date().getFullYear();
+        loadCities();
+
+        // Only the green WA button opens WhatsApp
+        document.getElementById('ogcWhatsApp').addEventListener('click', () => {
+          if (!validateForm()) {
+            alert('Please complete all required fields correctly.');
+            return;
+          }
+          window.open(buildWaUrl(), '_blank');
+        });
+
+        // Request Call just validates (hook to CRM later if needed)
+        document.getElementById('ogcRequest').addEventListener('click', () => {
+          if (!validateForm()) {
+            alert('Please complete all required fields correctly.');
+            return;
+          }
+          alert('Thanks! Our consultant will call you shortly.');
+        });
+      });
+    })();
+  </script>
+
+  <!-- Keep your site JS last -->
+  <script src="script.js"></script>
+</body>
+</html>
