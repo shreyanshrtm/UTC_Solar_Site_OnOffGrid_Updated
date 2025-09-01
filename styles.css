@@ -681,3 +681,150 @@ footer a:hover{ text-decoration: underline; }
 
 /* If any parent container clips the menu, disable it */
 header, .ty-hero, .ty-wrap { overflow: visible; }
+
+
+/* WhatsApp floating button */
+.wa-float{
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #25D366;
+  color: #fff;
+  box-shadow: 0 10px 18px rgba(0,0,0,.18);
+  z-index: 2147483000; /* above carousels/headers */
+  text-decoration: none;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.wa-float:hover{ transform: translateY(-1px); box-shadow: 0 12px 22px rgba(0,0,0,.22); }
+.wa-float svg{ display:block; }
+@media (max-width: 575.98px){
+  .wa-float{ right: 12px; bottom: 12px; width: 52px; height: 52px; }
+  .wa-float svg{ width: 24px; height: 24px; }
+}
+
+
+/* Make big headings fluid & wrap safely inside carousels/heroes */
+.hero-resi h1,
+.com-hero h1,
+.carousel .display-1,
+.carousel .display-2,
+.carousel .display-3,
+.carousel .display-4,
+.carousel .display-5,
+.carousel .display-6 {
+  font-size: clamp(22px, 6vw, 48px);
+  line-height: 1.2;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  margin-bottom: .5rem;
+}
+
+/* Make sure hero containers don’t cause horizontal scroll */
+.on-grid-hero,
+.com-hero,
+.soc-hero,
+.carousel,
+.carousel-item {
+  overflow: hidden;
+}
+
+/* Add safe padding on mobile so text doesn’t hug edges */
+@media (max-width: 575.98px){
+  .hero-resi .container,
+  .com-hero .container,
+  .soc-hero .container,
+  .carousel .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}
+
+.carousel-caption{
+  left: auto; right: auto; width: 100%;
+  padding-left: 16px; padding-right: 16px;
+  text-align: left;
+}
+
+/* Keep navbar WhatsApp button visible */
+.navbar .btn#whatsappCTA{
+  display: inline-flex !important;
+  align-items: center;
+  gap: .5rem;
+}
+
+
+/* Force nav CTA buttons (Signup + WhatsApp) to same alignment */
+.navbar .nav-item .btn {
+  padding: 0.45rem 1rem;   /* uniform height */
+  font-weight: 600;        /* consistent bold text */
+  border-radius: 0.375rem; /* consistent rounding */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.2;
+}
+
+/* Ensure equal vertical alignment in navbar */
+.navbar .nav-link.btn {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+/* Navbar CTA buttons (Signup + WhatsApp) uniform alignment */
+.navbar .nav-item .btn {
+  padding: 0.45rem 1rem;   /* same vertical height */
+  font-weight: 600;
+  border-radius: 0.375rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.2;
+  height: 42px;            /* force same height */
+}
+
+/* Keep spacing consistent */
+.navbar .nav-link.btn {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+
+/* ===== Mobile navbar polish (≤ lg) ===== */
+@media (max-width: 991.98px){
+
+  /* Make menu items stack nicely */
+  .navbar .navbar-collapse {
+    padding: .5rem 0;
+    overflow: visible;          /* prevents clipping */
+  }
+
+  /* Full-width, same height CTAs (yellow + green) */
+  .navbar .nav-item .btn{
+    display: flex;
+    width: 100%;
+    height: 48px;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    border-radius: .5rem;
+    margin: 6px 0;              /* spacing between the two buttons */
+    padding: 0 1rem;            /* consistent touch targets */
+  }
+
+  /* Make dropdown menus behave like inline lists on mobile */
+  .navbar .dropdown-menu{
+    position: static;
+    float: none;
+    width: 100%;
+    margin-top: .25rem;
+    border: 1px solid rgba(0,0,0,.08);
+    box-shadow: none;
+  }
+  .navbar .dropdown-item{ padding: .6rem 1rem; }
+}

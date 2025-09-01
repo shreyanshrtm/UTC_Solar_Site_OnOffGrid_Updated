@@ -450,6 +450,39 @@
   </script>
 
   <!-- Site-wide JS last -->
-  <script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+<script src="forms.js"></script>  <!-- handles Request Quote + WA -->
+<script src="wa.js"></script>
+  <script>
+document.getElementById("serviceForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+
+  const payload = {
+    form_type: "service",
+    name: document.getElementById("servName").value.trim(),
+    phone: document.getElementById("servPhone").value.trim(),
+    email: document.getElementById("servEmail").value.trim() || null,
+    city: document.getElementById("servCity").value.trim() || null,
+    service_type: document.querySelector("input[name='serviceType']:checked")?.value || null,
+    notes: document.getElementById("servNotes").value.trim() || null,
+    consent: document.getElementById("servConsent").checked
+  };
+
+  try {
+    const res = await fetch("/.netlify/functions/submit-form", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload)
+    });
+    const data = await res.json();
+    if (!data.ok) throw new Error(data.message || "Submit failed");
+    alert("Thanks! Service lead saved. ID: " + data.id);
+    e.target.reset();
+  } catch (err) {
+    alert("Error submitting form: " + err.message);
+  }
+});
+</script>
 </body>
 </html>

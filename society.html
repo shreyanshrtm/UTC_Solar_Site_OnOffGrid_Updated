@@ -44,7 +44,12 @@
         <li class="nav-item">
           <a class="nav-link btn btn-warning ms-lg-2 text-dark fw-bold" href="residential.html#lead-form">Signup for Free Electricity</a>
         </li>
-        <li class="nav-item"><a class="nav-link btn btn-success ms-lg-2 text-white" id="whatsappCTA" target="_blank">WhatsApp</a></li>
+                <li class="nav-item">
+          <a class="btn btn-success nav-cta text-white ms-lg-1"
+             id="whatsappCTA" target="_blank" href="#">
+            WhatsApp
+          </a>
+        </li>
       </ul>
     </div>
   </div>
@@ -505,4 +510,67 @@
 <!-- Keep your site JS last -->
 <script src="script.js"></script>
 
-</body></html>
+  <!-- Your other scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+<script src="forms.js"></script>  <!-- this now handles submit + WA -->
+<script src="wa.js"></script>
+</script>
+document.getElementById("societyForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+
+  const payload = {
+    form_type: "society",
+    name: document.getElementById("socName").value.trim(),
+    phone: document.getElementById("socPhone").value.trim(),
+    email: document.getElementById("socEmail").value.trim() || null,
+    city: document.getElementById("socCity").value.trim() || null,
+    society_name: document.getElementById("societyName").value.trim() || null,
+    flats_count: document.getElementById("flatsCount").value || null,
+    consent: document.getElementById("socConsent").checked
+  };
+
+  try {
+    const res = await fetch("/.netlify/functions/submit-form", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload)
+    });
+    const data = await res.json();
+    if (!data.ok) throw new Error(data.message || "Submit failed");
+    alert("Thanks! Society lead saved. ID: " + data.id);
+    e.target.reset();
+  } catch (err) {
+    alert("Error submitting form: " + err.message);
+  }
+});
+</script>
+
+  <!-- WhatsApp link setter -->
+  <script>
+  (function(){
+    var WA_NUMBER = "918668353906";
+    try {
+      fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+        if(d?.branding?.whatsappNumber){
+          WA_NUMBER = String(d.branding.whatsappNumber).replace(/[^0-9]/g,'') || WA_NUMBER;
+        }
+        setLinks();
+      }).catch(setLinks);
+    } catch(e){ setLinks(); }
+
+    function setLinks(){
+      var cta = document.getElementById('whatsappCTA');
+      if (cta && (!cta.href || cta.getAttribute('href')==='#')) {
+        cta.href = 'https://wa.me/'+WA_NUMBER;
+      }
+      var flo = document.getElementById('waFloat');
+      if (flo && (!flo.href || flo.getAttribute('href')==='#')) {
+        flo.href = 'https://wa.me/'+WA_NUMBER;
+      }
+    }
+  })();
+  </script>
+</body>
+</html>
+

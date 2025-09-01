@@ -1,0 +1,31 @@
+{
+  "name": "utc-solar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "UTC Solar site",
+  "scripts": {
+  "dev": "netlify dev --port 5050",
+  "build": "echo No build step"
+}
+
+
+,
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.4",
+    "csv-stringify": "^6.6.0"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shreyanshrtm/UTC_Solar_Site_OnOffGrid_Updated.git"
+  },
+  "bugs": {
+    "url": "https://github.com/shreyanshrtm/UTC_Solar_Site_OnOffGrid_Updated/issues"
+  },
+  "homepage": "https://github.com/shreyanshrtm/UTC_Solar_Site_OnOffGrid_Updated#readme",
+  "license": "ISC"
+}
+

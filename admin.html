@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>UTC Solar — Admin</title>
+  <style>
+    body { font-family: system-ui, Arial, sans-serif; margin: 1.5rem; }
+    header, form, .controls { display: grid; gap: .5rem; max-width: 1080px; }
+    table { border-collapse: collapse; width: 100%; margin-top: 1rem; }
+    th, td { border: 1px solid #ccc; padding: .5rem; font-size: .95rem; vertical-align: top; }
+    th { background: #f4f4f4; }
+    .row { display: grid; grid-template-columns: 1fr 1fr 1fr auto; gap: .5rem; }
+    .token { max-width: 520px; }
+    .muted { color: #666; font-size: .9rem; }
+    .pill { padding: .15rem .45rem; border-radius: 999px; background:#eee; }
+    .toolbar { display:flex; gap:.5rem; align-items:center; }
+    .toolbar > * { padding:.5rem .6rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>UTC Solar — Leads Admin</h1>
+    <div class="muted">Enter your admin token to view/export leads. (Set <code>ADMIN_TOKEN</code> in Netlify env vars.)</div>
+    <input id="token" class="token" type="password" placeholder="Admin token">
+    <div class="row">
+      <select id="form_type">
+        <option value="">All Types</option>
+        <option value="residential">Residential</option>
+        <option value="commercial">Commercial</option>
+        <option value="society">Housing Society</option>
+        <option value="service">Cleaning & Maintenance</option>
+      </select>
+      <input id="q" placeholder="Search name/phone/email/city">
+      <input id="limit" type="number" min="1" max="200" value="50" title="Rows per page">
+      <div class="toolbar">
+        <button id="load">Load</button>
+        <button id="prev">Prev</button>
+        <button id="next">Next</button>
+        <a id="csv" href="#" download="leads.csv">Download CSV</a>
+      </div>
+    </div>
+  </header>
+
+  <table id="tbl">
+    <thead>
+      <tr>
+        <th>When</th>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Contact</th>
+        <th>Location</th>
+        <th>Company / Load</th>
+        <th>Society / Flats</th>
+        <th>Service</th>
+        <th>Notes</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script type="module">
+    const els = {
+      token: document.getElementById('token'),
+      form_type: document.getElementById('form_type'),
+      q: document.getElementById('q'),
+      limit: document.getElementById('limit'),
+      load: document.getElementById('load'),
+      prev: document.getElementById('prev'),
+      next: document.getElementById('next'),
+      csv: document.getElementById('csv'),
+      tbody: document.querySelector('#tbl tbody'),
+    };
+
+    let offset = 0;
+
+    async function fetchLeads() {
+      const params = new URLSearchParams();
+      if (els.form_type.value) params.set('form_type', els.form_type.value);
+      if (els.q.value.trim()) params.set('q', els.q.value.trim());
+      params.set('limit', els.limit.value || '50');
+      params.set('offset', String(offset));
+
+      const res = await fetch('/.netlify/functions/list-leads?' + params.toString(), {
+        headers: { 'x-admin-token': els.token.value }
+      });
+      if (!res.ok) {
+        alert('Unauthorized or error.');
+        return { items: [], total: 0 };
+      }
+      return res.json();
+    }
+
+    function render(rows) {
+      els.tbody.innerHTML = rows.map(r => `
+        <tr>
+          <td>${new Date(r.created_at).toLocaleString()}</td>
+          <td><span class="pill">${r.form_type || ''}</span></td>
+          <td>${r.name || ''}</td>
+          <td>
+            <div>${r.phone || ''}</div>
+            <div class="muted">${r.email || ''}</div>
+          </td>
+          <td>${[r.city, r.address].filter(Boolean).join('<br>')}</td>
+          <td>${[r.company_name, r.load_requirement_kw ? r.load_requirement_kw + ' kW' : ''].filter(Boolean).join('<br>')}</td>
+          <td>${[r.society_name, r.flats_count ? r.flats_count + ' flats' : ''].filter(Boolean).join('<br>')}</td>
+          <td>${r.service_type || ''}</td>
+          <td>${r.notes || ''}</td>
+        </tr>
+      `).join('');
+    }
+
+    async function load() {
+      const { items, total } = await fetchLeads();
+      render(items);
+      els.prev.disabled = offset <= 0;
+      els.next.disabled = offset + Number(els.limit.value || 50) >= total;
+
+      // CSV link
+      const csvParams = new URLSearchParams();
+      csvParams.set('token', els.token.value);
+      els.csv.href = '/.netlify/functions/export-leads?' + csvParams.toString();
+    }
+
+    els.load.addEventListener('click', () => { offset = 0; load(); });
+    els.prev.addEventListener('click', () => { offset = Math.max(0, offset - Number(els.limit.value || 50)); load(); });
+    els.next.addEventListener('click', () => { offset = offset + Number(els.limit.value || 50); load(); });
+
+    // Press Enter in token/search to reload
+    [els.token, els.q].forEach(el => el.addEventListener('keydown', e => {
+      if (e.key === 'Enter') { offset = 0; load(); }
+    }));
+  </script>
+</body>
+</html>

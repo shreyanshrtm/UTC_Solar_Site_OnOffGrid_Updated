@@ -434,5 +434,31 @@
 
   <!-- (Optional) your site-wide JS -->
   <script src="script.js"></script>
+  <script src="forms.js"></script>
+  <script src="wa.js"></script>
+  <script>
+  (function(){
+    var WA_NUMBER = "918668353906"; // fallback
+    // Optional: pull from data.json if present
+    fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+      if(d?.branding?.whatsappNumber){
+        WA_NUMBER = String(d.branding.whatsappNumber).replace(/[^0-9]/g,'') || WA_NUMBER;
+      }
+    }).catch(()=>{});
+    function setWA(){
+      var el = document.getElementById('whatsappCTA');
+      if(!el) return;
+      if(!el.getAttribute('href') || el.getAttribute('href')==='#'){
+        el.setAttribute('href', 'https://wa.me/'+WA_NUMBER);
+      }
+      // Prevent accidental hiding
+      el.style.display = 'inline-flex';
+      el.classList.add('d-inline-flex');
+    }
+    document.addEventListener('DOMContentLoaded', setWA);
+    document.addEventListener('visibilitychange', setWA);
+    window.addEventListener('resize', setWA);
+  })();
+</script>
 </body>
 </html>

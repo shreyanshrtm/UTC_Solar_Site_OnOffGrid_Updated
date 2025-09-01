@@ -77,7 +77,12 @@
         <li class="nav-item">
           <a class="nav-link btn btn-warning ms-lg-2 text-dark fw-bold" href="residential.html#lead-form">Signup for Free Electricity</a>
         </li>
-        <li class="nav-item"><a class="nav-link btn btn-success ms-lg-2 text-white" id="whatsappCTA" target="_blank">WhatsApp</a></li>
+               <li class="nav-item">
+          <a class="btn btn-success nav-cta text-white ms-lg-1"
+             id="whatsappCTA" target="_blank" href="#">
+            WhatsApp
+          </a>
+        </li>
       </ul>
     </div>
   </div>
@@ -478,8 +483,13 @@
   })();
 </script>
 
+<a class="wa-float" id="waFloat" target="_blank" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true">
+    <circle cx="16" cy="16" r="16" fill="currentColor"></circle>
+    <path fill="#fff" d="M22.5 17.7c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.6.1-.2.2-.7.8-.9 1-.2.2-.3.2-.6.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.3-1.4-1.5-.1-.2 0-.4.1-.6.1-.1.2-.3.3-.4.1-.1.1-.2.2-.3.1-.1.1-.2.2-.3.1-.1.1-.2 0-.4 0-.1-.6-1.5-.8-2-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.6 3.9 3.6 2.3 1 2.3.7 2.7.7.4 0 1.4-.6 1.6-1.2.2-.6.2-1.1.2-1.2 0-.1-.1-.1-.3-.2z"/>
+  </svg>
+</a>
 
-  <a class="wa-float" id="waFloat" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
   <!-- Page-scoped JS: only the WA button triggers WhatsApp -->
@@ -561,5 +571,32 @@
 
   <!-- Keep your site JS last -->
   <script src="script.js"></script>
+  <script src="forms.js"></script>
+  <script src="wa.js"></script>
+  <script>
+  (function(){
+    var WA_NUMBER = "918668353906"; // fallback
+    // Optional: pull from data.json if present
+    fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+      if(d?.branding?.whatsappNumber){
+        WA_NUMBER = String(d.branding.whatsappNumber).replace(/[^0-9]/g,'') || WA_NUMBER;
+      }
+    }).catch(()=>{});
+    function setWA(){
+      var el = document.getElementById('whatsappCTA');
+      if(!el) return;
+      if(!el.getAttribute('href') || el.getAttribute('href')==='#'){
+        el.setAttribute('href', 'https://wa.me/'+WA_NUMBER);
+      }
+      // Prevent accidental hiding
+      el.style.display = 'inline-flex';
+      el.classList.add('d-inline-flex');
+    }
+    document.addEventListener('DOMContentLoaded', setWA);
+    document.addEventListener('visibilitychange', setWA);
+    window.addEventListener('resize', setWA);
+  })();
+</script>
+
 </body>
 </html>
