@@ -10,11 +10,31 @@
     "targetOffset": 0.9
   },
   "cities": {
-    "Delhi": 9.0,
-    "Mumbai": 12.0,
-    "Pune": 10.0,
-    "Bengaluru": 9.5,
-    "Hyderabad": 8.5,
-    "Chennai": 8.0
+    "Ratlam": 8.25,
+    "Indore": 8.60,
+    "Ujjain": 8.40,
+    "Neemuch": 8.20,
+    "Mandsaur": 8.20,
+    "Jaora": 8.10,
+    "Badnagar": 8.15,
+    "Petlawad": 8.05,
+    "Jhabua": 8.00,
+    "Nagda": 8.30,
+    "Khachrod": 8.10,
+    "Mahidpur": 8.10,
+    "Dhar": 8.45,
+    "Dewas": 8.50,
+    "Alot": 8.00,
+    "Sailana": 8.00,
+    "Piploda": 8.00,
+    "Manasa": 8.10,
+    "Jawad": 8.10,
+    "Garoth": 8.05,
+    "Sitamau": 8.00,
+    "Shamgarh": 8.00,
+    "Thandla": 8.00,
+    "Meghnagar": 8.00,
+    "Banswara": 8.25,
+    "Pratapgarh": 8.20
   }
 }
